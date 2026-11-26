@@ -7,14 +7,25 @@ from pydantic import BaseModel, Field
 
 
 class ScheduleGenerateRequest(BaseModel):
-    academic_year: str = Field(..., min_length=1, max_length=32)
-    semester: str = Field(..., min_length=1, max_length=32)
+    academic_year: str = Field(
+        ...,
+        min_length=1,
+        max_length=32,
+        description="Calendar year as digits (e.g. 2026); forwarded to Attendance as academicYear",
+    )
+    semester: str = Field(
+        ...,
+        min_length=1,
+        max_length=32,
+        description="Fall, Spring, or Summer; forwarded to Attendance as semester",
+    )
 
 
 class SessionOut(BaseModel):
     id: int
     lesson_id: int
-    instructor_user_id: str
+    crn: Optional[str] = None
+    instructor_user_id: Optional[str] = None
     room_id: int
     room_name: str
     timeslot_id: str
@@ -34,7 +45,8 @@ class SessionOut(BaseModel):
 class UnscheduledOut(BaseModel):
     id: int
     lesson_id: int
-    instructor_user_id: str
+    crn: Optional[str] = None
+    instructor_user_id: Optional[str] = None
     times_per_week: int
     sessions_assigned: int
     sessions_needed: int
@@ -83,9 +95,19 @@ class SessionPatchRequest(BaseModel):
     timeslot_id: Optional[str] = None
 
 
+class SessionAssignRequest(BaseModel):
+    room_id: int
+    timeslot_id: str
+
+
 class SessionPatchResponse(BaseModel):
     session: SessionOut
     message: str = "Updated"
+
+
+class SessionAssignResponse(BaseModel):
+    session: SessionOut
+    message: str = "Assigned"
 
 
 class SessionOptionsResponse(BaseModel):

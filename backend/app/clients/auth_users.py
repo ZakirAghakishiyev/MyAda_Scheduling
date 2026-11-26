@@ -48,6 +48,11 @@ def _instructor_from_auth_user(u: AuthUserListItem) -> InstructorDto:
 
 
 def fetch_instructors() -> list[InstructorDto]:
+    if settings.use_mock_data:
+        from app.mock_data.reader import load_instructors
+
+        return load_instructors()
+
     # Prefer explicit service token; fall back to per-request Bearer from Scheduling Swagger (if present).
     token = (settings.auth_service_access_token or "").strip()
     if not token:

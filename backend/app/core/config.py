@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     # Admin access token for server-side GET /api/auth/users-by-role/{role} (instructors list)
     auth_service_access_token: str = Field(default="", alias="AUTH_SERVICE_ACCESS_TOKEN")
     http_timeout_seconds: float = 30.0
+    # When true, rooms / lessons / instructors come from app/mock_data/*.csv instead of
+    # Location / Attendance / Auth. Flip to false (or unset) to use live services again.
+    use_mock_data: bool = Field(default=False, alias="USE_MOCK_DATA")
     dev_user_id_header: str = "X-User-Id"
     # Comma-separated origins, or "*" for any origin (credentials disabled for "*")
     cors_origins: str = Field(default="*", alias="CORS_ORIGINS")

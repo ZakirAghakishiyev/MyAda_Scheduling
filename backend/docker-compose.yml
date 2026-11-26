@@ -25,13 +25,13 @@ services:
       - "5010:8000"
     environment:
       DATABASE_URL: "postgresql+psycopg2://postgres:postgres@postgres:5432/scheduling"
-      ATTENDANCE_BASE_URL: "${ATTENDANCE_BASE_URL:-https://myada.site/attendance}"
+      # Local gateway on host (ApiGateway :5000). Override for deploy, e.g. https://myada.site/attendance
+      ATTENDANCE_BASE_URL: "${ATTENDANCE_BASE_URL:-http://host.docker.internal:5000/attendance}"
       ATTENDANCE_ACCESS_TOKEN: "${ATTENDANCE_ACCESS_TOKEN:-}"
-      # Override with gateway, e.g. https://myada.site/location/api/v1
-      LOCATION_BASE_URL: "${LOCATION_BASE_URL:-https://myada.site/location/api/v1}"
-      # Auth gateway root, e.g. https://myada.site/auth (backend calls /api/auth/... under this base)
-      AUTH_BASE_URL: "${AUTH_BASE_URL:-https://myada.site/auth}"
+      LOCATION_BASE_URL: "${LOCATION_BASE_URL:-http://host.docker.internal:5000/location/api/v1}"
+      AUTH_BASE_URL: "${AUTH_BASE_URL:-http://host.docker.internal:5000/auth}"
       AUTH_SERVICE_ACCESS_TOKEN: "${AUTH_SERVICE_ACCESS_TOKEN:-}"
+      USE_MOCK_DATA: "${USE_MOCK_DATA:-true}"
       HTTP_TIMEOUT_SECONDS: "30"
     depends_on:
       postgres:

@@ -5,7 +5,7 @@ from sqlalchemy.orm import Session
 
 from app.clients.attendance import fetch_lessons_for_scheduling
 from app.clients.location import fetch_rooms
-from app.core.errors import UpstreamError
+from app.core.errors import UpstreamError, ValidationAppError
 from app.db.models import ScheduleRun, ScheduleRunStatus, ScheduledSession, UnscheduledLesson
 from app.scheduler.engine import LessonInput, RoomInput, build_summary, run_scheduler
 from app.scheduler.timeslots import DAY_ORDER, TIMESLOTS
@@ -37,8 +37,14 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
     db.flush()
 
     try:
-        lesson_dtos = fetch_lessons_for_scheduling()
+        lesson_dtos = fetch_lessons_for_scheduling(academic_year, semester)
         room_dtos = fetch_rooms()
+    except (UpstreamError, ValidationAppError) as e:
+        run.status = ScheduleRunStatus.failed.value
+        run.completed_at = _utcnow()
+        run.error_message = e.message
+        db.commit()
+        raise
     except Exception as e:
         run.status = ScheduleRunStatus.failed.value
         run.completed_at = _utcnow()
@@ -47,13 +53,16 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
         raise
 
     if not room_dtos:
+        from app.core.config import settings
+
+        source = "mock data" if settings.use_mock_data else "Location service"
         run.status = ScheduleRunStatus.failed.value
         run.completed_at = _utcnow()
-        run.error_message = "No rooms returned from Location service"
+        run.error_message = f"No rooms returned from {source}"
         db.commit()
         raise UpstreamError(run.error_message)
 
-    instructor_ids = {l.instructor_user_id for l in lesson_dtos}
+    instructor_ids = {l.instructor_user_id for l in lesson_dtos if l.instructor_user_id}
     pref_inputs = pref_service.load_engine_preferences(db, instructor_ids, academic_year, semester)
 
     lessons: list[LessonInput] = []
@@ -64,6 +73,7 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
                 "instructor_user_id": l.instructor_user_id,
                 "course_code": l.course_code,
                 "course_title": l.course_title,
+                "crn": l.crn,
                 "times_per_week": l.times_per_week,
                 "enrollment": l.enrollment,
                 "max_capacity": l.max_capacity,
@@ -86,7 +96,7 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
                 ScheduledSession(
                     schedule_run_id=run.id,
                     lesson_id=int(block["lesson_id"]),
-                    instructor_user_id=str(block["instructor_user_id"]),
+                    instructor_user_id=block.get("instructor_user_id"),
                     room_id=rid,
                     room_name=format_room_display(room_dto),
                     timeslot_id=str(sess["slot_id"]),
@@ -97,6 +107,7 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
                     sequence_index=seq,
                     course_code=block.get("course_code"),
                     course_title=block.get("course_title"),
+                    crn=block.get("crn"),
                     enrollment=int(block.get("enrollment", 0)),
                     room_capacity=int(sess.get("room_capacity", 0)),
                 )
@@ -108,7 +119,7 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
             UnscheduledLesson(
                 schedule_run_id=run.id,
                 lesson_id=int(block["lesson_id"]),
-                instructor_user_id=str(block["instructor_user_id"]),
+                instructor_user_id=block.get("instructor_user_id"),
                 times_per_week=int(block["times_per_week"]),
                 sessions_assigned=int(block["sessions_assigned"]),
                 sessions_needed=int(block["sessions_needed"]),
@@ -118,6 +129,7 @@ def generate_schedule(db: Session, academic_year: str, semester: str) -> Schedul
                 ),
                 course_code=block.get("course_code"),
                 course_title=block.get("course_title"),
+                crn=block.get("crn"),
                 enrollment=int(block.get("enrollment", 0)),
             )
         )

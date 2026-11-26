@@ -1,103 +1,744 @@
 lesson_id,course_title,subject_description,course_number,crn,instructor,available_seats,lessons_per_week,instructor_user_id
-1,Computer Science,Computer Science,1001,10099,"Sadili, Nuraddin(Primary)",39,3,80f7f6d4-3ab5-5512-96f6-7d6585a2ae96
-2,Programming Principles I,Computer Science,1101,10520,"Aliyev, Azar(Primary)",40,2,6bf96180-65b9-53df-9b9b-643395309848
-3,Programming Principles I,Computer Science,1101,10898,"Aliyev, Azar(Primary)",40,2,6bf96180-65b9-53df-9b9b-643395309848
-4,Programming Principles I,Computer Science,1101,10899,"Aliyev, Azar(Primary)",41,2,6bf96180-65b9-53df-9b9b-643395309848
-5,Programming Principles I,Computer Science,1101,10900,"Medvediev, Mykhailo(Primary)",40,2,10a166a0-1436-5aa0-b03b-e10a5f5ec292
-6,Programming Principles I,Computer Science,1101,10901,"Ahmadov, Mahmud(Primary)",40,2,f151ecbc-a591-5940-b7e0-7e55496c5ffa
-7,Programming Principles I,Computer Science,1101,10902,"Hajisoy, Minura(Primary)",40,2,fce9dbf1-9533-57c2-a8d3-9788bb60896a
-8,Programming Principles I,Computer Science,1101,10903,"Medvediev, Mykhailo(Primary)",40,2,10a166a0-1436-5aa0-b03b-e10a5f5ec292
-9,Programming Principles I,Computer Science,1101,10943,"Hasanzada, Azar(Primary)",40,2,d88121ef-7150-5e60-a8d5-35ba68713409
-10,Intro to Computer Networks,Computer Science,2303,10100,"Mammadov, Orkhan(Primary)",41,2,49658e0e-bce9-5cb1-af13-eafa8ed8cd81
-11,Intro to Computer Networks,Computer Science,2303,10101,"Mammadov, Orkhan(Primary)",38,2,49658e0e-bce9-5cb1-af13-eafa8ed8cd81
-12,Intro to Computer Networks,Computer Science,2303,10102,"Mammadov, Orkhan(Primary)",43,2,49658e0e-bce9-5cb1-af13-eafa8ed8cd81
-13,Intro to Computer Networks,Computer Science,2303,10103,"Mammadov, Orkhan(Primary)",35,2,49658e0e-bce9-5cb1-af13-eafa8ed8cd81
-14,Human-Computer Interaction,Computer Science,2405,10872,"Guluzada, Lala(Primary)",40,2,c10b7393-7bd7-56f4-a138-0ae6d16c902a
-15,Computer Org. & Architecture,Computer Science,2406,10104,"Burns, John Thomas(Primary)",49,2,247f1b23-7987-5b23-9f4f-5861a8051cd7
-16,Computer Org. & Architecture,Computer Science,2406,10105,"Burns, John Thomas(Primary)",41,2,247f1b23-7987-5b23-9f4f-5861a8051cd7
-17,Computer Graphics,Computer Science,2408,10106,"Yusubov, Araz(Primary)Aliyev, Azar",40,2,b7239845-3e02-5860-85a7-1392dc623c40
-18,Computer Graphics,Computer Science,2408,10107,"Yusubov, Araz(Primary)Aliyev, Azar",36,2,b7239845-3e02-5860-85a7-1392dc623c40
-19,Intro to Software Engineering,Computer Science,3509,10108,"Ismayilova, Kamila(Primary)",40,2,04b385ae-293c-5ea2-a3c0-a69cd212e36f
-20,Intro to Software Engineering,Computer Science,3509,10938,"Ismayilova, Kamila(Primary)",35,2,04b385ae-293c-5ea2-a3c0-a69cd212e36f
-21,Artificial Intelligence,Computer Science,3613,10110,"Mammadov, Samir(Primary)",37,2,e47633cd-1dd7-5d81-abbe-9edd344305aa
-22,Artificial Intelligence,Computer Science,3613,10111,"Mammadov, Samir(Primary)",35,2,e47633cd-1dd7-5d81-abbe-9edd344305aa
-23,Database Systems,Computer Science,3615,10112,"Hasanov, Jamaladdin(Primary)",40,2,e02e4fd9-60b7-5187-9b31-1452abb836ab
-24,Database Systems,Computer Science,3615,10113,"Imanov, Nurlan(Primary)",41,2,84f6d3ec-4142-5a86-8fe5-2687f8605dcd
-25,Machine Learning,Computer Science,4734,10551,"Mammadov, Samir(Primary)",40,2,e47633cd-1dd7-5d81-abbe-9edd344305aa
-26,Machine Learning,Computer Science,4734,10859,"Mammadov, Samir(Primary)",40,2,e47633cd-1dd7-5d81-abbe-9edd344305aa
-27,Software Fundamentals,Computer Science,6201,11042,"Guvvatli, Fidan(Primary)",20,2,979c3d86-6241-5497-82bd-abbaff251c3c
-28,Machine Intelligence,Computer Science,6210,11033,"Guvvatli, Fidan(Primary)",25,2,979c3d86-6241-5497-82bd-abbaff251c3c
-29,Design&Analysis of Algorithms,Computer Science,6212,10114,"Medvediev, Mykhailo(Primary)",20,2,10a166a0-1436-5aa0-b03b-e10a5f5ec292
-30,Advanced Software Paradigms,Computer Science,6221,10115,"Hasanov, Jamaladdin(Primary)",20,2,e02e4fd9-60b7-5187-9b31-1452abb836ab
-31,Advanced Machine Learning,Computer Science,6365,11043,"Guvvatli, Fidan(Primary)",20,2,979c3d86-6241-5497-82bd-abbaff251c3c
-32,Unix Systems Administration,Computer Science,6418,11034,"Guvvatli, Fidan(Primary)",25,2,979c3d86-6241-5497-82bd-abbaff251c3c
-33,Computer Systems Architecture,Computer Science,6461,10116,"Burns, John Thomas(Primary)",20,2,247f1b23-7987-5b23-9f4f-5861a8051cd7
-34,Network Security,Computer Science,6541,11045,"Guvvatli, Fidan(Primary)",20,2,979c3d86-6241-5497-82bd-abbaff251c3c
-35,Special Topics: NLP for Health,Computer Science,6910,11044,"Guvvatli, Fidan(Primary)",20,2,979c3d86-6241-5497-82bd-abbaff251c3c
-36,Web & Mobile I,Information Technology,2302,10210,"Sadili, Nuraddin(Primary)",40,2,80f7f6d4-3ab5-5512-96f6-7d6585a2ae96
-37,Web & Mobile I,Information Technology,2302,10211,"Sadili, Nuraddin(Primary)",40,2,80f7f6d4-3ab5-5512-96f6-7d6585a2ae96
-38,Principles of Distributed Systems,Information Technology,3507,10212,"Burns, John Thomas(Primary)",45,2,247f1b23-7987-5b23-9f4f-5861a8051cd7
-39,Cyber Security Fundamentals,Information Technology,3508,10213,"Aliyev, Rashad(Primary)",34,2,e7eea3a9-c209-5d2d-ae90-0e9c23ddfdf5
-40,Cyber Security Fundamentals,Information Technology,3508,10861,"Aliyev, Rashad(Primary)",35,2,e7eea3a9-c209-5d2d-ae90-0e9c23ddfdf5
-41,IT Project Management,Information Technology,3609,10214,"Yusubov, Araz(Primary)",33,2,296eef0b-965b-5fad-a7a5-87c371e5628e
-42,IT Project Management,Information Technology,3609,10862,"Yusubov, Araz(Primary)",30,2,296eef0b-965b-5fad-a7a5-87c371e5628e
-43,Cryptography & Network Security,Information Technology,4733,10215,"Musayev, Vugar(Primary)",30,2,ee5a2e16-a6e3-5718-98fd-9363efa06107
-44,Intro to Big Data Analytics,Information Technology,4836,10216,"Suleymanov, Umid(Primary)",40,2,085d3061-98e9-5d78-bb22-5c2809a5e371
-45,Intro to Big Data Analytics,Information Technology,4836,10546,"Suleymanov, Umid(Primary)",54,2,085d3061-98e9-5d78-bb22-5c2809a5e371
-46,Princ. of Distributed Systems,Information Technology,6000,11028,"Burns, John Thomas(Primary)",12,2,247f1b23-7987-5b23-9f4f-5861a8051cd7
-47,Fundamentals of Business,Business Administration,1100,10782,"Ismayilova, Gulzar",41,2,fa5188e1-d778-5045-9f00-202c2c5f18b6
-48,Fundamentals of Business,Business Administration,1100,10783,"Allazov, Elvin",60,2,88537bcd-2530-593b-bd04-009db56bf898
-49,Fundamentals of Business,Business Administration,1100,10784,"Allazov, Elvin",60,2,88537bcd-2530-593b-bd04-009db56bf898
-50,Entrepreneurship,Business Administration,3600,11002,"Hajizada, Samir, Damirli, Huseyn, Levy Macedo, Alberto",30,2,efd182cf-579e-5b49-97cf-2e934f7ec971
-51,Entrepreneurship,Business Administration,3600,11003,"Hajizada, Samir, Damirli, Huseyn, Levy Macedo, Alberto",30,2,efd182cf-579e-5b49-97cf-2e934f7ec971
-52,Entrepreneurship,Business Administration,3600,11004,"Hajizada, Samir, Damirli, Huseyn, Levy Macedo, Alberto",30,2,efd182cf-579e-5b49-97cf-2e934f7ec971
-53,Entrepreneurship,Business Administration,3600,11005,"Hajizada, Samir, Damirli, Huseyn, Levy Macedo, Alberto",30,2,efd182cf-579e-5b49-97cf-2e934f7ec971
-54,Fundamentals of Intern. Bus.,Business Administration,4700,10224,"Brankovic, Azra",35,2,13da5a91-ae4d-5c1d-a40b-9d136a977a63
-55,E-Commerce Business,Business Administration,4703,10928,"Eyvazov, Elnur",40,2,fcfde0ee-9c8d-5ff6-bca5-8f1512aee4a0
-56,Business Policy & Strategy - Capstone I,Business Administration,4790,10055,"Aliyev, Ruslan",35,2,cbbb3510-ea0a-565a-98b1-be278911c1e5
-57,Business Policy & Strategy - Capstone I,Business Administration,4790,10056,"Hamelin, Nicolas",35,2,830bebe4-4902-53b2-bce5-d4da58461c11
-58,Leadership & Org. Behaviour,Business Administration,6100,10058,"Hasanov, Vusal",30,2,46992468-3b72-54f8-b8f7-c7fd294622e8
-59,Global Corporate Strategy,Business Administration,6101,10059,"Maharramov, Ramil",30,2,24c91843-6733-5faf-b913-d59d7d9e328a
-60,Entrepreneurship,Business Administration,6300,10060,"Bodewes, Wynand",30,2,a4d2474a-1af8-5a59-a1ea-dd8307049a91
-61,Introduction to Economics,Economics,1100,10908,"Mirishov, Kamil",30,2,6162a3be-4c1b-553f-95a3-c49232ab8926
-62,Introduction to Economics,Economics,1100,10909,"Heydarova, Nargiz",30,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-63,Introduction to Economics,Economics,1100,10910,"Heydarova, Nargiz",30,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-64,Introduction to Economics,Economics,1100,10911,"Mammadrzayev, Vusal",30,2,305cd961-9af5-5f36-9e9d-ce334813f319
-65,Principles of Microeconomics,Economics,1101,10119,"Heydarova, Nargiz",50,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-66,Principles of Microeconomics,Economics,1101,10120,"Heydarova, Nargiz",50,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-67,Principles of Microeconomics,Economics,1101,10509,"Mammadrzayev, Vusal",50,2,305cd961-9af5-5f36-9e9d-ce334813f319
-68,Principles of Microeconomics,Economics,1101,10510,"Mammadrzayev, Vusal",50,2,305cd961-9af5-5f36-9e9d-ce334813f319
-69,Principles of Microeconomics,Economics,1101,10946,"Babayeva, Kamala",50,2,ac80ef74-088c-5dcb-b2bc-b74bc378db56
-70,Principles of Microeconomics,Economics,1101,10947,"Mammadrzayev, Vusal",24,2,305cd961-9af5-5f36-9e9d-ce334813f319
-71,Principles of Microeconomics,Economics,1101,10997,"Bakhshaliyeva, Aydan",40,2,5a0611e4-c297-5541-82ab-fa7746aa81e4
-72,Principles of Economics I,Economics,1103,10121,"Rustamova, Narmina",42,2,0d755d25-9235-591a-89c6-ef8a37df1a5c
-73,Principles of Economics I,Economics,1103,10122,"Rustamova, Narmina",42,2,0d755d25-9235-591a-89c6-ef8a37df1a5c
-74,Principles of Economics I,Economics,1103,10123,"Bandad, Aysel",42,2,806b4d24-0b8a-58d6-af9d-a13290fd6801
-75,Principles of Economics I,Economics,1103,10124,"Bandad, Aysel",42,2,806b4d24-0b8a-58d6-af9d-a13290fd6801
-76,Principles of Economics I,Economics,1103,10125,"Bakhshaliyeva, Aydan",65,2,5a0611e4-c297-5541-82ab-fa7746aa81e4
-77,Principles of Macroeconomics,Economics,1202,10127,"Babazade, Amin",40,2,3d12e2a9-c5c8-5808-9d69-a1437087c74e
-78,Principles of Economics II,Economics,2101,10848,"Rustamova, Narmina",37,2,0d755d25-9235-591a-89c6-ef8a37df1a5c
-79,Principles of Economics II,Economics,2101,10849,"Rustamova, Narmina",37,2,0d755d25-9235-591a-89c6-ef8a37df1a5c
-80,Principles of Economics II,Economics,2101,10850,"Bandad, Aysel",37,2,806b4d24-0b8a-58d6-af9d-a13290fd6801
-81,Principles of Economics II,Economics,2101,10851,"Yeshilirmak, Muharrem",37,2,58de23ef-c3d5-5e9e-81a5-2005263355f7
-82,Principles of Economics II,Economics,2101,10852,"Gunesh, Ali",37,2,c7b3d1fd-5c92-5e6f-82a1-ca75fd73b146
-83,International Trade,Economics,3500,10130,"Yeshilirmak, Muharrem",40,2,58de23ef-c3d5-5e9e-81a5-2005263355f7
-84,Econometrics I,Economics,3501,10131,"Aliyev, Ruslan",44,2,cbbb3510-ea0a-565a-98b1-be278911c1e5
-85,Econometrics I,Economics,3501,10132,"Yusifzada, Tural",43,2,d6587268-9be6-587a-b8c2-e6226a03cc60
-86,Game Theory,Economics,3600,10781,"Keskin, Kerim",40,2,5703ef70-050d-5b24-91d8-28458d111da2
-87,Game Theory,Economics,3600,11048,"Abizada, Azar",35,2,6a251b6c-1ce2-5c23-929b-0f6847f2cd17
-88,Public Finance,Economics,3601,10523,"Yeshilirmak, Muharrem",40,2,58de23ef-c3d5-5e9e-81a5-2005263355f7
-89,"Money, Banking & Fin. Markets",Economics,4700,10134,"Nurmammadov, Elkin",40,2,dd260c5a-805e-5919-af16-66ed9d6c3199
-90,Labor Economics,Economics,4702,10135,"Gunesh, Ali",40,2,c7b3d1fd-5c92-5e6f-82a1-ca75fd73b146
-91,Growth & Development,Economics,4703,10136,"Gunesh, Ali",30,2,c7b3d1fd-5c92-5e6f-82a1-ca75fd73b146
-92,Economic Development,Economics,4712,10138,"Heydarova, Nargiz",50,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-93,Topics in Microeconomics: Conflict Resolution,Economics,4715,10139,"Keskin, Kerim",30,2,5703ef70-050d-5b24-91d8-28458d111da2
-94,History of Economic Thought,Economics,4716,10140,"Abushov, Kavus",32,2,e4faea16-a550-5446-81c0-693c0d198b91
-95,Azerbaijani Economy,Economics,4801,10141,"Abizada, Azar",40,2,6a251b6c-1ce2-5c23-929b-0f6847f2cd17
-96,International Trade & Finance,Economics,4802,10142,"Heydarova, Nargiz",45,2,513ecbbb-76dd-5c95-bd78-1311b830fab1
-97,International Trade & Finance,Economics,4802,10143,"Babazade, Amin",45,2,3d12e2a9-c5c8-5808-9d69-a1437087c74e
-98,Managerial Economics*,Economics,5100,10144,"Gurbanov, Sarvar",30,2,90c60396-bcb1-515f-be42-7a650036622f
-99,Managerial Economics,Economics,5101,10145,"Gunesh, Ali",20,2,c7b3d1fd-5c92-5e6f-82a1-ca75fd73b146
-100,Managerial Economics,Economics,5102,10146,"Babazade, Amin",30,2,3d12e2a9-c5c8-5808-9d69-a1437087c74e
-101,Managerial Economics,Economics,5102,10147,"Gurbanov, Sarvar",33,2,90c60396-bcb1-515f-be42-7a650036622f
-102,Econometrics for Management,Economics,5203,10962,"Abbasli, NIjat",25,2,986d0db5-cd33-58ca-84df-219287eafcc1
+1,Abstract Algebra II,MATH,3504,11154,Rafail Alizada,41,2,091cd526-a5ff-5fb8-9cc3-467fb7634e29
+2,Acad. Writing in Azerbaijani,WRIT,5103,10490,Naila Peken,40,1,2078ab22-42f8-59fe-8161-631e7beac4d2
+3,Acad. Writing in Azerbaijani,WRIT,5103,11069,Ilaha Hajiyeva,40,1,b67dcde0-24d1-5ae1-8fa7-155d528597b1
+4,Acad. Writing in Azerbaijani,WRIT,5103,11070,Naila Peken,40,1,2078ab22-42f8-59fe-8161-631e7beac4d2
+5,Academic Writing,WRIT,5100,10016,Gunel Madadli,42,1,0a9ae7d3-0228-5295-8a4e-cd320b25479a
+6,Accounting for Managers,ACCT,5100,10046,Mehriban Ahmadova,36,2,656ae78b-a6b4-540d-af07-9fe448227e37
+7,Administrative Law Clinic*,LGCL,4703,11265,Khayala Jamilova,20,2,8fc932e1-1c18-5efa-9bf4-3bc7642a21b8
+8,Adult Learning,CIAS,6303,10068,Jeyran Aghayeva,41,1,1370642f-0250-5037-9f1f-61317dd95813
+9,Advanced Computer Networks,INFT,4732,11139,Orkhan Mammadov,47,2,08b14b6a-ccc0-5fa9-872f-47303995b3a9
+10,Advanced Computer Networks,INFT,4732,11247,Nariman Aliyev,84,2,a7d34f6d-800f-5cb1-beb8-ebdf48696d14
+11,Advanced Corporate Finance,FINC,6101,10186,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+12,Advanced Software Paradigms,CSCI,6221,10115,Jamaladdin Hasanov,25,2,04ce114f-f204-5dfe-b229-7e80924518cc
+13,Advanced Topic in IT,INFT,4700,11138,Orkhan Mammadov,36,2,08b14b6a-ccc0-5fa9-872f-47303995b3a9
+14,Advanced Writ.&Acad.Discussion,WRIT,5102,10489,Tarana Bayramova,40,1,43bb9f87-6c1a-51fd-a235-7cb6cbc2504e
+15,Agricultural & Food Economics,AFCN,2300,10983,Parviz Aliyev,40,2,159f6aff-17c3-5579-93b2-d42cb052937b
+16,Agrometeorology&Agric.Ecology,AGFC,3501,11213,,40,5,
+17,Agronomy,AGFC,3500,11211,Sahil Guliyev,25,2,7a480281-64d1-5d0a-a885-25ca6d5992ee
+18,Anatomy,VETA,2300,11217,Asaf Omarov,40,2,f41bd47e-04e2-5518-907e-abc0e5ad4f8f
+19,Arboriculture,ARFR,3500,11214,,25,6,
+20,Architect Building Tech.Design,ABTD,3500,11187,,20,1,
+21,Architect Building Tech.Design,ABTD,3500,11188,,20,1,
+22,Architectural Design Studio,ARDN,2300,10976,Ermes Invernizzi,20,1,ea698f5e-4f34-5a67-b705-b89458d99e70
+23,Architectural Design Studio,ARDN,2300,10977,Ermes Invernizzi,20,1,ea698f5e-4f34-5a67-b705-b89458d99e70
+24,Art of Diplomacy,COMM,6300,10098,Juan Rodrigo Labardini Flores,41,2,f0ed7555-7a3d-5aa8-8ea5-3e1a8bc50946
+25,Assessment for Learning,CIAS,6300,10066,,21,1,
+26,Assessment for Learning,CIAS,6300,10067,Aytan Suleymanova,40,1,a3cb625f-87d5-53d9-8d49-4f716550b7b6
+27,Atelier for Technologies,TCDS,3500,11177,,42,1,
+28,Auditing,ACCT,4703,10778,Zaur Abdullazade,43,2,daa33504-6d45-5740-af44-181eff089ff1
+29,Automatn&Control in Power Eng.,EPEN,6501,11268,Pasha Pashazade,25,1,a467edd8-d81d-5685-b262-bc86d9c53481
+30,Azerb. Lang. for Intl.Students,LANG,3500,10573,Ilaha Hajiyeva,41,2,b67dcde0-24d1-5ae1-8fa7-155d528597b1
+31,Azerb. Music Appreciation*,MUSC,1100,10841,Sara Timurova,84,2,bb5fb8f6-4497-5b4e-8d82-461882d1340e
+32,Azerb. Music Appreciation*,MUSC,1100,10842,Sara Timurova,33,2,bb5fb8f6-4497-5b4e-8d82-461882d1340e
+33,Azerb. Music Appreciation*,MUSC,1100,10843,Sara Timurova,33,2,bb5fb8f6-4497-5b4e-8d82-461882d1340e
+34,Azerb. Music Appreciation*,MUSC,1100,10844,Parvin Rustamova,33,2,ec86b3f2-ac8d-5779-a03a-090ccea10e78
+35,Azerb. Music Appreciation*,MUSC,1100,10845,Parvin Rustamova,33,2,ec86b3f2-ac8d-5779-a03a-090ccea10e78
+36,Azerb. Music Appreciation*,MUSC,1100,10846,Parvin Rustamova,84,2,ec86b3f2-ac8d-5779-a03a-090ccea10e78
+37,Azerb. Music Appreciation*,MUSC,1100,11063,Humay Ahmadova,84,2,86e984d3-8dc6-50e9-8cef-fabb421ac854
+38,Azerb. Music Appreciation*,MUSC,1100,11064,Humay Ahmadova,41,2,86e984d3-8dc6-50e9-8cef-fabb421ac854
+39,Azerb. Music Appreciation*,MUSC,1100,11065,Humay Ahmadova,85,2,86e984d3-8dc6-50e9-8cef-fabb421ac854
+40,Azerbaijani Culture*,CULT,1100,10840,Nariman Gasimzade,42,2,5905c4ff-f330-568e-a9ed-b46a6b06886d
+41,Azerbaijani Culture*,CULT,1100,11054,Nariman Gasimzade,42,2,5905c4ff-f330-568e-a9ed-b46a6b06886d
+42,Azerbaijani Culture*,CULT,1100,11055,Nariman Gasimzade,42,2,5905c4ff-f330-568e-a9ed-b46a6b06886d
+43,Azerbaijani Culture*,CULT,1100,11056,"Afat Muradova, Nizami Jafarov",85,2,756e9d61-f64b-5120-abde-026da6cb9c5e
+44,Azerbaijani Culture*,CULT,1100,11057,Afat Muradova,85,2,ed5a00af-d117-559e-8af4-8a96c5c20ccf
+45,Azerbaijani Culture*,CULT,1100,11058,Aygun Huseynli,42,2,12816ecd-2077-5d64-b365-1a6feffd3400
+46,Azerbaijani Culture*,CULT,1100,11059,Aygun Huseynli,42,2,12816ecd-2077-5d64-b365-1a6feffd3400
+47,Azerbaijani Culture*,CULT,1100,11060,Aygun Huseynli,42,2,12816ecd-2077-5d64-b365-1a6feffd3400
+48,Azerbaijani Culture*,CULT,1100,11061,Aygun Huseynli,42,2,12816ecd-2077-5d64-b365-1a6feffd3400
+49,Azerbaijani Culture*,CULT,1100,11062,Aygun Huseynli,42,2,12816ecd-2077-5d64-b365-1a6feffd3400
+50,Azerbaijani Economy,ECON,4801,10141,Azar Abizada,35,1,069bf51c-5fca-520d-8a8b-fb060123addc
+51,Azerbaijani Government,POLS,2301,10804,Azad Garibov,84,2,6b6b0153-3a0b-5269-a649-fc3b26c50917
+52,Azerbaijani Government,POLS,2301,10805,Fariz Ismailzade,84,2,5db7756b-142c-5954-b644-1ef9e2e686cb
+53,Azerbaijani Government,POLS,2301,11111,Azad Garibov,84,2,6b6b0153-3a0b-5269-a649-fc3b26c50917
+54,Azerbaijani Lng&Literature III,TGLG,5300,10561,Ilaha Hajiyeva,40,1,b67dcde0-24d1-5ae1-8fa7-155d528597b1
+55,Banking,FINC,4704,10178,Mugabil Isayev,84,2,d9d501ac-c9b5-510f-86bc-fe4a6be9ea1f
+56,Banking,FINC,4704,10179,Mugabil Isayev,42,2,d9d501ac-c9b5-510f-86bc-fe4a6be9ea1f
+57,Banking,FINC,4704,11261,Mugabil Isayev,42,2,d9d501ac-c9b5-510f-86bc-fe4a6be9ea1f
+58,Bas.Design Stud.for Intr.Dsn.,BADN,2300,10974,Leyla Hasanova,20,1,e4d441e4-6fac-5992-91da-5ca5bec19f13
+59,Bas.Design Stud.for Intr.Dsn.,BADN,2300,10975,Leyla Hasanova,20,1,e4d441e4-6fac-5992-91da-5ca5bec19f13
+60,Basic Design Stud.for Com.Dsgn,BADN,2400,11178,,20,1,
+61,Basic Design Stud.for Com.Dsgn,BADN,2400,11179,,20,1,
+62,Basic of Architectural Techn.,ARCT,2400,11193,,20,1,
+63,Basics of Repr. & Survey,APPT,2300,10981,,42,2,
+64,Basis of Statistics,STAT,2404,11185,Nigar Aghayeva,42,2,a456acad-6b6f-59dc-95cb-bfb5825a10c0
+65,Biochemistry,CHEM,2302,10988,Madina Guliyeva,25,2,ff8cf891-0314-5027-99cd-012f771acb51
+66,Biochemistry,CHEM,2302,11220,,40,2,
+67,Biology of Microorganisms,AFMB,3500,11202,Saida Aliyeva,39,6,a414d06f-fa49-55e0-9af3-be21a03155a7
+68,Botany,BIOL,2300,10986,Mehraj Abbasov,40,2,bb566204-78b0-5e81-aff7-3051b135341b
+69,Brand Management,MRKT,4703,10313,Huseyn Damirli,42,1,d7037795-177c-570d-9d16-58069f1a2e61
+70,Building Physics,BLPH,3500,11191,Gulyaz Najafova,42,1,4c771331-33c7-5a4d-a561-7a6288ba9873
+71,Bus. Pol.& Strategy-Capstone I,BUSA,4790,10055,Ruslan Aliyev,35,2,2dcd4e4a-dd68-5abd-abc2-c2f63e1892e4
+72,Bus. Pol.& Strategy-Capstone I,BUSA,4790,10056,Turan Naghiyeva,43,2,f05bc4d2-fa3f-559f-9d72-264d6f42e50c
+73,Bus.Valuat.&Corp.Restructuring,FINC,6107,10192,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+74,Business & Innovation,GMGT,6303,10796,Elvin Alizade,42,3,00abe228-a661-5eb8-b9d8-847de4842379
+75,Business Analytics,MIDS,4700,10302,Hulisi Ogut,41,1,73294420-d959-5751-9b93-9b52b6e5e257
+76,Business Communication I,MCOM,2301,10276,Tatiana Ravalli,41,2,e9b7b360-4e10-544c-b6b3-ce55d953654a
+77,Business Communication I,MCOM,2301,10277,Tatiana Ravalli,41,2,e9b7b360-4e10-544c-b6b3-ce55d953654a
+78,Business Law,BLAW,4800,10050,Elnur Eyvazov,40,2,34507e42-324f-5780-9739-ff45a6ce60c2
+79,Business Performance Analysis,ACCT,5103,11241,Elvin Alizade,40,1,00abe228-a661-5eb8-b9d8-847de4842379
+80,Business Statistics,STAT,2301,10459,Fidan Alisultanova,41,2,14452f98-01cc-57d1-98af-1afc149a153a
+81,Business Statistics,STAT,2301,10460,Farid Gadirli,49,2,33a79ce7-7ba8-5941-ac32-8f0688cf87e7
+82,Business Statistics,STAT,2301,10461,Farid Gadirli,41,2,33a79ce7-7ba8-5941-ac32-8f0688cf87e7
+83,Business Strategy,SMGT,5100,10929,,40,0,
+84,Business Strategy for Lawyers,SMGT,4701,11210,Movlan Pashayev,25,1,b2a54fe2-aec8-5410-b29c-22274ed6ed2b
+85,Calculus I,MATH,1111,10994,Abdelgadir Basil Mohamed,42,2,606d999c-d52b-5d80-bd53-873f5c693cc2
+86,Calculus I,MATH,1001,11260,"Mujgan Aliyeva, Tural Huseynov",41,3,9b933f35-5472-5806-9ac7-dd44d9fac3b3
+87,Calculus I,MATH,1111,11271,Nisa Idrisova,49,2,125f0457-9f90-5ffe-8229-5f76256dfd2a
+88,Calculus I,MATH,1111,11272,Nisa Idrisova,47,2,125f0457-9f90-5ffe-8229-5f76256dfd2a
+89,Calculus II,MATH,1202,10789,Ismayil Jafarov,41,3,8a3eb2c3-43b8-594b-9f57-2fed1e92f9f8
+90,Calculus II,MATH,1202,10790,Ismayil Jafarov,41,3,8a3eb2c3-43b8-594b-9f57-2fed1e92f9f8
+91,Calculus II,MATH,1202,10791,Ismayil Jafarov,41,3,8a3eb2c3-43b8-594b-9f57-2fed1e92f9f8
+92,Calculus II,MATH,1202,11256,"Mujgan Aliyeva, Fidan Alisultanova",85,3,ff34bc19-2182-529c-bd01-7f3096170788
+93,Calculus II,MATH,1222,10890,"Vugar Musayev, Zamina Guliyeva",287,2,507a3257-d503-5689-baf8-bcf1b367ae32
+94,Calculus II,MATH,1222,10891,"Vugar Musayev, Zamina Guliyeva",287,2,507a3257-d503-5689-baf8-bcf1b367ae32
+95,Calculus II,MATH,1222,10892,Vugar Musayev,287,1,82b6d49f-f90f-5628-86c9-24256e30a9ea
+96,Calculus II,MATH,1222,10893,Vugar Musayev,287,2,82b6d49f-f90f-5628-86c9-24256e30a9ea
+97,Calculus II,MATH,1222,10894,"Vugar Musayev, Samin Malik",287,2,a7965e84-8e62-5c57-bd00-d254f7f7f289
+98,Calculus II,MATH,1222,10895,"Vugar Musayev, Javanshir Azizov",287,2,4898473b-c05a-58f9-83af-17dc4d17d50f
+99,Calculus II,MATH,1222,10896,"Vugar Musayev, Javanshir Azizov",287,2,4898473b-c05a-58f9-83af-17dc4d17d50f
+100,Calculus II,MATH,1222,10897,"Vugar Musayev, Javanshir Azizov",287,2,4898473b-c05a-58f9-83af-17dc4d17d50f
+101,Capstone I,AFCN,6390,11010,,40,0,
+102,Career Dev. Skills&Strategies,PDEV,3900,10537,Aygun Nuraliyeva,35,1,5195ff96-1824-5d06-9897-62360727b83c
+103,Career Dev. Skills&Strategies,PDEV,3900,10538,Aygun Nuraliyeva,35,1,5195ff96-1824-5d06-9897-62360727b83c
+104,Career Dev. Skills&Strategies,PDEV,3900,10539,Aygun Nuraliyeva,35,1,5195ff96-1824-5d06-9897-62360727b83c
+105,Career Dev. Skills&Strategies,PDEV,3900,10540,Aygun Nuraliyeva,35,1,5195ff96-1824-5d06-9897-62360727b83c
+106,Career Dev. Skills&Strategies,PDEV,3900,10541,Nigar Altayzada,35,1,79f9baff-24aa-51f4-ba63-6d8891654fa8
+107,Career Dev. Skills&Strategies,PDEV,3900,10542,Nigar Altayzada,35,1,79f9baff-24aa-51f4-ba63-6d8891654fa8
+108,Career Dev. Skills&Strategies,PDEV,3900,10543,Nigar Altayzada,42,1,79f9baff-24aa-51f4-ba63-6d8891654fa8
+109,Career Dev. Skills&Strategies,PDEV,3900,10544,Nigar Altayzada,35,1,79f9baff-24aa-51f4-ba63-6d8891654fa8
+110,Career Dev. Skills&Strategies,PDEV,3900,10854,Aydan Aghayeva,35,1,3cb9be66-1ff3-5e96-ba0f-e904697d6207
+111,Career Dev. Skills&Strategies,PDEV,3900,10855,Aydan Aghayeva,43,1,3cb9be66-1ff3-5e96-ba0f-e904697d6207
+112,Career Dev. Skills&Strategies,PDEV,3900,10937,Aydan Aghayeva,42,1,3cb9be66-1ff3-5e96-ba0f-e904697d6207
+113,Career Dev. Skills&Strategies,PDEV,3900,11203,Aydan Aghayeva,35,1,3cb9be66-1ff3-5e96-ba0f-e904697d6207
+114,Career Dev. Skills&Strategies,PDEV,3900,11208,Aygun Nuraliyeva,39,2,5195ff96-1824-5d06-9897-62360727b83c
+115,Chemistry,CHEM,2300,10512,Mirza Abdullayev,42,3,198f67b0-fa47-5d78-accb-d752ec8d3e38
+116,Chemistry,CHEM,2301,10982,Sabina Ismikhanli,25,2,dc9da220-fabe-5660-8d35-cf2a5b087a81
+117,Chemistry,CHEM,2301,10990,Sabina Ismikhanli,40,2,dc9da220-fabe-5660-8d35-cf2a5b087a81
+118,Chemistry,CHEM,2301,11216,Sabina Ismikhanli,25,2,dc9da220-fabe-5660-8d35-cf2a5b087a81
+119,Chemistry,CHEM,2300,11227,Mirza Abdullayev,42,3,198f67b0-fa47-5d78-accb-d752ec8d3e38
+120,Civil Procedure*,PCLW,2300,10344,Abiddin Huseynov,84,2,b48e3ec4-591e-516a-a799-0848c6e8d59f
+121,Civil Procedure*,PCLW,2300,10345,Rashid Aliyev,36,2,fda80415-2e2e-574d-9b13-79740a68593a
+122,Civil Procedure*,PCLW,2300,10346,Ragib Gurbanov,42,2,5073942d-6925-5178-90df-ee817f178470
+123,Civil Procedure*,PCLW,2300,10955,,42,2,
+124,Communic. for Public Servants*,COMM,5300,10957,Shafag Mehraliyeva,40,5,0ab2cd8b-0a62-5d16-bb1a-d415773489e7
+125,Communication Theory&Research,MCOM,4700,10801,Neda Salahshour,41,2,830872a4-2fce-525e-aedf-deeb2a319c3d
+126,Comparative Politics,POLS,3501,10392,Ferit Murat Ozkaleli,84,2,f2a113e7-c14a-53d2-af1c-2046c1c9a9b6
+127,Comparative Politics,POLS,3501,11093,Ferit Murat Ozkaleli,84,2,f2a113e7-c14a-53d2-af1c-2046c1c9a9b6
+128,Comparative Politics,POLS,3501,11094,Mark McAdam,41,2,45cddbe9-796b-582e-a0ba-82a68e6638d6
+129,Comparative Politics,POLS,6301,10399,Mark McAdam,25,1,45cddbe9-796b-582e-a0ba-82a68e6638d6
+130,Comparative Public Administr.,PADM,4702,11264,Tural Huseynli,84,2,cebfefa8-8fcb-5d1a-bdc4-f4a9f99f01c3
+131,Competitive Programming I,SITE,2301,10433,Mykhailo Medvediev,85,2,97203eec-2c3e-57d2-aba8-f69bb0939c0b
+132,Computer Graphics,CSCI,2408,10106,Araz Yusubov,25,2,bfac4ad8-9aa9-5f06-8aba-4e07e26b88bb
+133,Computer Graphics,CSCI,2408,10107,Araz Yusubov,43,2,bfac4ad8-9aa9-5f06-8aba-4e07e26b88bb
+134,Computer Graphics,CSCI,2408,11136,Araz Yusubov,35,2,bfac4ad8-9aa9-5f06-8aba-4e07e26b88bb
+135,Computer Org. & Architecture,CSCI,2406,10104,John Burns,41,2,4e3dc528-95d9-51d7-90ef-6fad449c1286
+136,Computer Org. & Architecture,CSCI,2406,10105,John Burns,84,2,4e3dc528-95d9-51d7-90ef-6fad449c1286
+137,Computer Org. & Architecture,CSCI,2406,11142,John Burns,42,2,4e3dc528-95d9-51d7-90ef-6fad449c1286
+138,Computer Science,CSCI,1001,10099,Mykhailo Medvediev,84,3,97203eec-2c3e-57d2-aba8-f69bb0939c0b
+139,Computer Systems Architecture,CSCI,6461,11263,John Burns,25,2,4e3dc528-95d9-51d7-90ef-6fad449c1286
+140,Conflict Resolution,ECON,4715,10139,Kerim Keskin,42,1,b9346dfc-0403-5c4c-95f7-37453bb2479e
+141,Constitutional Law*,PBLW,1100,10321,Javid Gadirov,36,2,dab0e8b8-b9d8-5da1-9edb-f7e8067d575f
+142,Constitutional Law*,PBLW,1100,10322,Tabriz Jafarov,43,2,f4efe562-0aa5-530d-a61a-afd3f8a75823
+143,Constitutional Law*,PBLW,1100,10323,Tabriz Jafarov,35,2,f4efe562-0aa5-530d-a61a-afd3f8a75823
+144,Constitutional Law*,PBLW,1100,10912,Tabriz Jafarov,35,2,f4efe562-0aa5-530d-a61a-afd3f8a75823
+145,Consumer Psychology,MRKT,4705,11258,Nicolas Hamelin,40,1,a8e47133-6545-58ed-85af-6a7b4a8de6fa
+146,Contmp.Issues in Teacher Educ.,SOCS,5100,10455,Vafa Yunusova,25,1,3984b9d4-4aa3-5663-b54c-83a0613ae22c
+147,Contmp.Issues in Teacher Educ.,SOCS,5100,10492,Sevgi Turan,40,1,a24adbe8-2e54-5891-8952-02a2ef7259bc
+148,Control Engineering,ENCE,4807,11199,,42,3,
+149,Corp. Govern.&Investor Relat.,FINC,6102,10187,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+150,Corporate Finance,FINC,4700,10175,Farid Gadirli,35,2,33a79ce7-7ba8-5941-ac32-8f0688cf87e7
+151,Corporate Finance,FINC,4700,10176,Fuzuli Aliyev,35,2,fd9703df-8957-5439-8cf0-cab2f09333be
+152,Corporate Finance,FINC,4700,10177,Fuzuli Aliyev,42,2,fd9703df-8957-5439-8cf0-cab2f09333be
+153,Corporate Finance,FINC,4700,11077,,85,2,
+154,Corporate Valuation,FINC,4705,10180,,43,1,
+155,Corporate Valuation,FINC,4705,10779,Omar Farooq,84,2,01ac02bf-e71f-5d33-83b9-e9ff93c5851f
+156,Corporate Valuation,FINC,5103,11244,,40,1,
+157,Creative Writing,MCOM,3505,11090,Mehriban Afandiyeva,35,2,7626d8f0-b483-5fa9-aa16-d9418051ff3e
+158,Criminal Law Clinic*,LGCL,4702,10231,Vidadi Jafarov,25,2,4e8e01e1-fcfd-5c9d-8cff-d1c3f88f54f4
+159,Criminal Law II*,PBLW,2302,10330,Kamala Nazarova,47,3,74e4e6c8-2827-5f21-bcaa-e0b96e8cbd3e
+160,Criminal Law II*,PBLW,2302,10332,Kamala Nazarova,42,3,74e4e6c8-2827-5f21-bcaa-e0b96e8cbd3e
+161,Criminal Law II*,PBLW,2302,10333,Kamala Nazarova,85,3,74e4e6c8-2827-5f21-bcaa-e0b96e8cbd3e
+162,Criminal Law II*,PBLW,2302,10970,Vusal Isayev,84,2,d4c2b405-c405-5165-8b56-f5091d943d2e
+163,Criminal Procdrl Law: Trial*,PCLW,3502,10348,Mahir Abbasov,35,1,630cc448-bc0d-5311-80fd-bdf004ae4b87
+164,Criminal Procdrl Law: Trial*,PCLW,3502,11133,Saleh Hajiyev,42,2,58e44bf1-c7df-5eba-8d09-12cd4d1871f5
+165,Criminal Procdrl Law: Trial*,PCLW,3502,11229,,42,2,
+166,Critical Thinking & Analysis,MCOM,4701,10283,Tural Huseynli,85,2,cebfefa8-8fcb-5d1a-bdc4-f4a9f99f01c3
+167,Crossâ€Cultural Management,GMGT,5200,11085,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+168,Curriculum & Assessment,CIAS,5152,10965,Sevgi Turan,40,1,a24adbe8-2e54-5891-8952-02a2ef7259bc
+169,Curriculum & Assessment,CIAS,5152,11068,Ulker Ibrahimova,25,1,01760615-3b77-5825-ac36-1babb9e62abc
+170,Cyber Security Fundamentals,INFT,3508,10213,Rashad Aliyev,42,2,f0cee87b-4fab-53f1-af34-13b78428c7b6
+171,Cyber Security Fundamentals,INFT,3508,10861,Rashad Aliyev,42,2,f0cee87b-4fab-53f1-af34-13b78428c7b6
+172,Cybersecurity Law,PBLW,6302,11132,,40,0,
+173,Data & Computing Skills,PDEV,2302,10350,Khalil Israfilzada,42,2,81f97584-ca1a-5b6c-bf89-27a22959620f
+174,Data & Computing Skills,PDEV,2302,10351,Khalil Israfilzada,42,2,81f97584-ca1a-5b6c-bf89-27a22959620f
+175,Data & Computing Skills,PDEV,2302,10352,Khalil Israfilzada,42,2,81f97584-ca1a-5b6c-bf89-27a22959620f
+176,Data & Computing Skills,PDEV,2302,10353,Khalil Israfilzada,42,2,81f97584-ca1a-5b6c-bf89-27a22959620f
+177,Data & Computing Skills,PDEV,2302,10354,Minura Hajisoy,41,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+178,Data & Computing Skills,PDEV,2302,10355,Minura Hajisoy,41,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+179,Data & Computing Skills,PDEV,2302,10356,Afag Huseynova,42,2,81a84265-2336-546b-849d-da0f9118f36e
+180,Data & Computing Skills,PDEV,2302,10357,Afag Huseynova,40,2,81a84265-2336-546b-849d-da0f9118f36e
+181,Data & Computing Skills,PDEV,2302,10358,Afag Huseynova,42,2,81a84265-2336-546b-849d-da0f9118f36e
+182,Data & Computing Skills,PDEV,2302,10582,Minura Hajisoy,41,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+183,Data & Computing Skills,PDEV,2302,10594,Mushvig Imamverdiyev,42,2,f609d2c0-2be7-5dda-919e-0c0eb4254c25
+184,Data & Computing Skills,PDEV,2302,10595,Najaf Babayev,40,2,b91836ad-c02f-5535-b70c-344661245b56
+185,Data & Computing Skills,PDEV,2302,10622,Najaf Babayev,40,2,b91836ad-c02f-5535-b70c-344661245b56
+186,Data & Computing Skills,PDEV,2302,10824,Khalil Israfilzada,42,2,81f97584-ca1a-5b6c-bf89-27a22959620f
+187,Data & Computing Skills,PDEV,2302,11021,Najaf Babayev,40,2,b91836ad-c02f-5535-b70c-344661245b56
+188,Data Structures & Algorithms,CSCI,2304,11146,Azar Aliyev,35,2,8a4d4160-19df-5ccc-8701-17719b453e8c
+189,Data Structures & Algorithms,CSCI,2304,11147,Azar Aliyev,35,2,8a4d4160-19df-5ccc-8701-17719b453e8c
+190,Data Structures & Algorithms,CSCI,2304,11148,Azar Aliyev,36,2,8a4d4160-19df-5ccc-8701-17719b453e8c
+191,Database Systems,CSCI,3615,10112,Minura Hajisoy,85,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+192,Database Systems,CSCI,3615,10113,Jamaladdin Hasanov,85,2,04ce114f-f204-5dfe-b229-7e80924518cc
+193,Decision Making Tools,MIDS,5105,10306,Azar Abizada,25,2,069bf51c-5fca-520d-8a8b-fb060123addc
+194,Derivative Securities,FINC,4702,10777,Jalal Rayi,42,1,32ef25d2-c8be-5627-85d7-8eb95479a853
+195,Design&Analysis of Algorithms,CSCI,6212,10114,Mykhailo Medvediev,25,2,97203eec-2c3e-57d2-aba8-f69bb0939c0b
+196,Devel. Effec. Teaching Methods,CIAS,5251,10065,Ulker Ibrahimova,41,1,01760615-3b77-5825-ac36-1babb9e62abc
+197,Digit.Draw.Std.for Inter. Dsgn,DREP,3500,11175,,20,1,
+198,Digit.Draw.Std.for Inter. Dsgn,DREP,3500,11176,,20,1,
+199,Digital Finance and FinTech,FINC,6108,10193,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+200,Digital Logic Design,ENCE,2301,10156,Pasha Pashazade,85,2,a467edd8-d81d-5685-b262-bc86d9c53481
+201,Digital Marketing,MRKT,4701,10312,Manaf Khudiyev,43,1,bcc14baa-e949-57c6-9692-18b23360e4f1
+202,Digital Media&Storytelling I,MCOM,3503,11110,Mohamed Osman Elsayed Mukhtar,84,2,d18f4df3-d3e1-5b1f-aba2-d9d0d55d94b9
+203,Digital Media&Storytelling I,MCOM,3503,11230,Mohamed Osman Elsayed Mukhtar,84,2,d18f4df3-d3e1-5b1f-aba2-d9d0d55d94b9
+204,Digital Representation,REPR,3500,11190,,42,1,
+205,Diplomatic History,HIST,4700,11100,Daniel Pommier,41,2,b6945aea-f789-5db1-9982-6844266f37bd
+206,Discrete Geometry,MATH,3607,11201,Yagub Aliyev,20,2,b7d4b6e2-d945-5897-8e4d-131f8ace8fe8
+207,Discrete Structures,MATH,1101,10246,Fuad Hajiyev,287,2,29c74303-aa72-5ea8-adda-df08ba092d64
+208,Discrete Structures,MATH,1101,10247,Fuad Hajiyev,287,2,29c74303-aa72-5ea8-adda-df08ba092d64
+209,Discrete Structures,MATH,1101,10248,Fuad Hajiyev,287,2,29c74303-aa72-5ea8-adda-df08ba092d64
+210,Discrete Structures,MATH,1101,10249,"Fuad Hajiyev, Rafail Alizada",287,2,c5213de5-9304-571c-899e-9b63caee4f84
+211,Discrete Structures,MATH,1101,11024,"Fuad Hajiyev, Elchin Hasanalizade",287,2,35d7e5a2-7a79-546e-adb2-d66d93c8c22f
+212,Discrete Structures,MATH,1101,11194,"Fuad Hajiyev, Elchin Hasanalizade",287,2,35d7e5a2-7a79-546e-adb2-d66d93c8c22f
+213,Discrete Structures,MATH,1101,11195,"Fuad Hajiyev, Elchin Hasanalizade",287,2,35d7e5a2-7a79-546e-adb2-d66d93c8c22f
+214,Discrete Structures,MATH,1101,11196,"Fuad Hajiyev, Elchin Hasanalizade",287,2,35d7e5a2-7a79-546e-adb2-d66d93c8c22f
+215,Drawing Fundamentals,REPR,1200,10906,,42,1,
+216,Drawing Fundamentals,REPR,1200,11233,,42,1,
+217,Drawing Studio for Comm.Design,DREP,2402,11180,,20,1,
+218,Drawing Studio for Comm.Design,DREP,2402,11181,,20,1,
+219,Drawing Studio for Intr.Design,DREP,2300,10972,Deniz Ozge Aytaj,20,1,474191ff-e729-522c-93d8-132835fe1379
+220,Drawing Studio for Intr.Design,DREP,2300,10973,Deniz Ozge Aytaj,20,1,474191ff-e729-522c-93d8-132835fe1379
+221,Dsgn.Research Std.for Int.Dsgn,INDM,3500,11173,,20,1,
+222,Dsgn.Research Std.for Int.Dsgn,INDM,3500,11174,,20,1,
+223,E-Commerce Business,BUSA,4703,10928,Elnur Eyvazov,40,2,34507e42-324f-5780-9739-ff45a6ce60c2
+224,E-Commerce Business,BUSA,4703,11081,Elnur Eyvazov,40,2,34507e42-324f-5780-9739-ff45a6ce60c2
+225,E-Governance,PADM,6309,11120,Elmir Aghasoy,35,1,5e557e91-a859-5680-b412-5dda01290160
+226,ESG & Responsible Finance,FINC,6109,11163,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+227,Econ. Pol. Analysis - Capstone,ECON,4890,11276,,40,0,
+228,Econometrics I,ECON,3501,10131,Ruslan Aliyev,70,2,2dcd4e4a-dd68-5abd-abc2-c2f63e1892e4
+229,Econometrics I,ECON,3501,10132,Vusal Mammadrzayev,42,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+230,Econometrics I,ECON,3501,11078,,70,2,
+231,Econometrics II,ECON,3602,11255,Tural Yusifzada,35,2,042eb64e-1a0f-56b6-8133-45e3ce804fcd
+232,Econometrics for Management,ECON,5203,11243,NIjat Abbasli,40,1,34b6f25c-cf5b-550f-bdc8-e3adb2c31d97
+233,Economic Development,ECON,4712,11168,Nargiz Heydarova,42,2,bf100ba2-967e-512f-9567-17c7a2c53ef3
+234,Edu. Pol. & Man. - Capstone I,EDUC,6390,10154,Samira Hajiyeva,41,1,7fecd0e5-7bf8-5e2e-ab2a-5ead9beed14d
+235,Edu. Pol. & Man. - Capstone I,EDUC,6390,10485,Majid Bayramli,40,1,41f8e4dc-d334-5425-a20e-f218e2fba854
+236,Educational Policy,EDUC,6302,10774,Jeyran Aghayeva,25,1,1370642f-0250-5037-9f1f-61317dd95813
+237,Educational Psychology,SOCS,5151,10964,Elmina Kazimzada,40,1,859c0345-5511-5c21-93e1-29cb06e3a43c
+238,Electric Circuits Design,ENCE,2402,11140,Wisam Al-Dayyeni,84,2,c3925b1c-8173-5c05-9e9a-d74ae33f7657
+239,Electrical Machines,ELNG,4702,10863,,42,4,
+240,Electrical Power Systems I,ELNG,4711,11200,,42,4,
+241,Embedded Systems,ENCE,6140,11047,,40,1,
+242,Engineering Drawing,MENG,3500,10875,Burcu Ramazanli,36,2,21165036-ce7d-566e-90cc-daadbe01df04
+243,English I,EAPP,5102,11012,Irada Vahabova,25,2,13dc7903-fbc8-548d-84c6-390abae8d404
+244,English I,EAPP,5102,11274,Sevinj Rashidova,25,2,f06dfd65-1c6b-5a08-988a-0a5715ababa1
+245,Entrepreneurship,BUSA,6300,10060,Wynand Bodewes,40,5,d1693fde-11a7-579d-b1c9-2fec7abbb562
+246,Entrepreneurship,BUSA,3600,11234,Samir Hajizada,287,2,091731b6-9f2b-5aa2-a2cf-d9df7cb217e2
+247,Entrepreneurship,BUSA,3600,11235,Samir Hajizada,287,2,091731b6-9f2b-5aa2-a2cf-d9df7cb217e2
+248,Entrepreneurship,BUSA,3600,11236,Samir Hajizada,287,1,091731b6-9f2b-5aa2-a2cf-d9df7cb217e2
+249,Entrepreneurship,BUSA,3600,11237,Samir Hajizada,287,1,091731b6-9f2b-5aa2-a2cf-d9df7cb217e2
+250,Environmental Law*,PBLW,3500,10334,Sadiga Mehdiyeva,35,2,17b33e03-e05a-50e2-a8ff-d7024a438240
+251,Environmental Law*,PBLW,3500,10336,Sadiga Mehdiyeva,43,2,17b33e03-e05a-50e2-a8ff-d7024a438240
+252,Environmental Law*,PBLW,3500,11262,Sadiga Mehdiyeva,35,2,17b33e03-e05a-50e2-a8ff-d7024a438240
+253,Ethics and Public Affairs,PUBA,4700,11105,Farkhad Aliyev,84,2,3d35e844-b3c6-5bab-be48-43f459443a21
+254,Ethics and Public Affairs,PUBA,4700,11106,Farkhad Aliyev,43,2,3d35e844-b3c6-5bab-be48-43f459443a21
+255,Family & Succession Law*,PRLW,4700,10406,Dunyamin Novruzov,42,2,8b421dff-b242-57af-a530-9ed39dbb4390
+256,Family & Succession Law*,PRLW,4700,10407,Sevinj Aliyeva,43,2,1c4ddef5-7c95-5525-91fd-f9eaa754bdd1
+257,Family & Succession Law*,PRLW,4700,10408,Natavan Rustamova,41,2,10cf87a7-6d90-529e-97d6-b4dabf4ff2d9
+258,Fin.Reporting&Perf.Measurement,FINC,5101,10182,Fidan Mehdiyeva-Musayeva,25,6,b2465c92-5c4e-5db6-837e-debb8393140b
+259,Finance,FINC,5102,10183,Mugabil Isayev,43,2,d9d501ac-c9b5-510f-86bc-fe4a6be9ea1f
+260,Financial Accounting,ACCT,1200,10042,Mehriban Ahmadova,35,2,656ae78b-a6b4-540d-af07-9fe448227e37
+261,Financial Accounting,ACCT,1200,10553,Mehriban Ahmadova,42,2,656ae78b-a6b4-540d-af07-9fe448227e37
+262,Financial Accounting,ACCT,1200,10785,Zaur Abdullazade,41,2,daa33504-6d45-5740-af44-181eff089ff1
+263,Financial Accounting,ACCT,1200,10786,Zaur Abdullazade,42,2,daa33504-6d45-5740-af44-181eff089ff1
+264,Financial Accounting,ACCT,1200,10787,Zaur Abdullazade,42,2,daa33504-6d45-5740-af44-181eff089ff1
+265,Financial Accounting,ACCT,1200,10788,Mehriban Ahmadova,42,2,656ae78b-a6b4-540d-af07-9fe448227e37
+266,Financial Investments,FINC,3600,10172,Omar Farooq,42,2,01ac02bf-e71f-5d33-83b9-e9ff93c5851f
+267,Financial Investments,FINC,3600,10173,Omar Farooq,85,2,01ac02bf-e71f-5d33-83b9-e9ff93c5851f
+268,Financial Markets Law*,PRLW,4702,10412,Ilham Huseynov,35,2,8feadf51-a3ca-560a-a43f-9aa03b2fcb6a
+269,Financial Markets&Institutions,FINC,6100,10185,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+270,Financial Markets&Institutions,FINC,4715,11166,Fuzuli Aliyev,42,2,fd9703df-8957-5439-8cf0-cab2f09333be
+271,Financial Markets&Institutions,FINC,4715,11167,Fuzuli Aliyev,42,2,fd9703df-8957-5439-8cf0-cab2f09333be
+272,Financial Reporting I,ACCT,4701,11223,Orkhan Talibzada,85,2,7a4acbc5-7991-536d-841a-b81b62312276
+273,Financial Reporting I,ACCT,4701,11224,Orkhan Talibzada,85,2,7a4acbc5-7991-536d-841a-b81b62312276
+274,Financial Risk Management,FINC,6103,10188,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+275,Fnd of Eng Thermo&Heat Trnsfr,MENG,3501,11197,Burcu Ramazanli,85,1,21165036-ce7d-566e-90cc-daadbe01df04
+276,Food Economics,AFCN,5100,11240,,40,5,
+277,Food Supply Chain Mgmt&Sustnb.,AFCN,6301,11013,,40,0,
+278,Foundations of a Legal System*,PBLW,1101,10325,Emin Karimov,36,2,4fbc577a-2b5c-5d0d-b090-7b19d916fc3e
+279,Foundations of a Legal System*,PBLW,1101,10913,Tabriz Jafarov,41,2,f4efe562-0aa5-530d-a61a-afd3f8a75823
+280,Foundations of a Legal System*,PBLW,1101,11169,Shahlar Mammadov,35,2,4e105367-21a3-51c7-9d7f-dacb8b0d6630
+281,Foundations of a Legal System*,PBLW,1101,11170,Shahlar Mammadov,36,2,4e105367-21a3-51c7-9d7f-dacb8b0d6630
+282,Fund. of Power Electronics,ECNG,4801,11198,,42,3,
+283,Fundamentals of Business,BUSA,1100,10782,Gulzar Ismayilova,85,2,aa54594f-1f2e-516b-a498-09cf9c36bd08
+284,Fundamentals of Business,BUSA,1100,10783,,85,2,
+285,Fundamentals of Sociology,SOCS,1200,10924,Umut Ozkaleli,84,2,d66c7d8b-8a3e-5960-8d23-ff40f5a0842a
+286,Fundamentals of Sociology,SOCS,1200,11115,Umut Ozkaleli,84,2,d66c7d8b-8a3e-5960-8d23-ff40f5a0842a
+287,Game Theory,ECON,3600,10781,Kerim Keskin,42,2,b9346dfc-0403-5c4c-95f7-37453bb2479e
+288,"Gender, Diversity & Culture",SOCS,3501,10451,Umut Ozkaleli,84,2,d66c7d8b-8a3e-5960-8d23-ff40f5a0842a
+289,Global Corporate Strategy,BUSA,6101,10059,,35,2,
+290,Global History,HIST,6300,11086,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+291,Global Perspectives,SOCS,1102,10468,Ulviyya Huseynova,41,2,aaf1ae20-9770-5b41-b143-846d9a296f5e
+292,Global Perspectives,SOCS,1102,10469,Ulviyya Huseynova,47,2,aaf1ae20-9770-5b41-b143-846d9a296f5e
+293,Global Perspectives,SOCS,1102,10470,Ulviyya Huseynova,47,2,aaf1ae20-9770-5b41-b143-846d9a296f5e
+294,Global Perspectives,SOCS,1102,10471,Ulviyya Huseynova,47,2,aaf1ae20-9770-5b41-b143-846d9a296f5e
+295,Global Perspectives,SOCS,1102,10472,Aytan Hajiyeva,43,2,819b1007-0162-5408-b31d-55b0e1f21583
+296,Global Perspectives,SOCS,1102,10473,Teymur Malikov,42,2,152fa0e5-850e-546e-9ea6-24b12fb0550b
+297,Global Perspectives,SOCS,1102,10474,Teymur Malikov,43,2,152fa0e5-850e-546e-9ea6-24b12fb0550b
+298,Global Perspectives,SOCS,1102,10475,Teymur Malikov,42,2,152fa0e5-850e-546e-9ea6-24b12fb0550b
+299,Global Perspectives,SOCS,1102,10476,Aytan Hajiyeva,42,2,819b1007-0162-5408-b31d-55b0e1f21583
+300,Global Perspectives,SOCS,1102,10477,Jeyhun Rzayev,84,2,ebee1dbb-6db2-56e3-879f-f17890514403
+301,Global Perspectives,SOCS,1102,10478,Jeyhun Rzayev,43,2,ebee1dbb-6db2-56e3-879f-f17890514403
+302,Global Perspectives,SOCS,1102,10479,Jeyhun Rzayev,84,2,ebee1dbb-6db2-56e3-879f-f17890514403
+303,Global Perspectives,SOCS,1102,10480,Ingilab Shahbazov,42,2,d0a512d8-3c60-5555-af05-0f6e44676fb7
+304,Global Perspectives,SOCS,1102,11053,Ingilab Shahbazov,42,2,d0a512d8-3c60-5555-af05-0f6e44676fb7
+305,Global Politics,INTA,6318,10792,Lala Jumayeva,25,4,aedd19dc-8fcf-5cc8-b35e-011e44b40c69
+306,Growth & Development,ECON,4703,10136,Ali Gunesh,42,1,501d3720-bd77-5582-9104-76b4238dfbdf
+307,HR Analytics,DNSC,6300,10794,Hulisi Ogut,42,2,73294420-d959-5751-9b93-9b52b6e5e257
+308,History of Azerbaijan,HIST,2302,10200,Rashad Mustafa,43,2,271e19aa-78e8-55f0-acda-86a2d0d3c949
+309,History of Azerbaijan,HIST,2302,10201,Gunel Mammadova,43,2,6ab84f3d-bb0d-54f4-a8ae-57fbe0619de3
+310,History of Azerbaijan,HIST,2302,10202,Gunel Mammadova,42,2,6ab84f3d-bb0d-54f4-a8ae-57fbe0619de3
+311,History of Azerbaijan,HIST,2302,10204,Gunel Mammadova,84,2,6ab84f3d-bb0d-54f4-a8ae-57fbe0619de3
+312,History of Azerbaijan,HIST,2302,10574,Gunel Mammadova,43,2,6ab84f3d-bb0d-54f4-a8ae-57fbe0619de3
+313,History of Azerbaijan,HIST,2302,10575,Gunel Mammadova,84,2,6ab84f3d-bb0d-54f4-a8ae-57fbe0619de3
+314,History of Azerbaijan,HIST,2302,10576,Ziyad Amrahov,42,2,5e9cbe28-ca14-5c77-ad4d-050ccc1f19ac
+315,History of Azerbaijan,HIST,2302,10577,Ziyad Amrahov,42,2,5e9cbe28-ca14-5c77-ad4d-050ccc1f19ac
+316,History of Azerbaijan,HIST,2302,10579,Rashad Mustafa,43,2,271e19aa-78e8-55f0-acda-86a2d0d3c949
+317,History of Azerbaijan,HIST,2302,10636,Rashad Mustafa,43,2,271e19aa-78e8-55f0-acda-86a2d0d3c949
+318,History of Design,HDSN,2300,10971,Carl Haddrell,42,1,62dfe990-68f5-5240-933c-b36c634e74dd
+319,History of Design,HDSN,2300,11066,Carl Haddrell,42,1,62dfe990-68f5-5240-933c-b36c634e74dd
+320,History of Mathematics,PHIL,4800,10936,Abdelgadir Basil Mohamed,84,2,606d999c-d52b-5d80-bd53-873f5c693cc2
+321,History of Modern Arts,HART,1100,10593,,42,2,
+322,History of Modern Arts,HART,1100,11232,,42,2,
+323,Human Resource Management,MGMT,4701,10294,Sabina Alakbarova,42,2,a25dcf2f-27a9-5f37-9b23-8d63471a07b1
+324,Human Resource Management,GMGT,4700,11267,Sabina Alakbarova,85,2,a25dcf2f-27a9-5f37-9b23-8d63471a07b1
+325,Human-Computer Interaction,CSCI,2405,10872,Lala Guluzada,43,2,c96fe064-9b6d-5344-9644-9c02235cd2a5
+326,Hygiene&Inspc.of Anim.Org.Food,IFAO,3500,11205,,39,5,
+327,IT Project Management,INFT,3609,10214,Rumiyya Alili,35,2,c694d27d-f632-510a-9fcd-697e9c9370b4
+328,IT Project Management,INFT,3609,10862,Rumiyya Alili,35,2,c694d27d-f632-510a-9fcd-697e9c9370b4
+329,IT Project Management,INFT,3609,11145,Rumiyya Alili,42,1,c694d27d-f632-510a-9fcd-697e9c9370b4
+330,"Identity, Diversity, Inclusion",SOCS,6300,10628,Turana Abdullayeva,25,1,f0682474-03a6-5f69-a46f-12b652327ffe
+331,Impl. Programs and Practices,EDUC,6300,11162,Gvendolyn Burchell,25,1,1088d437-4629-5ff1-816b-a4fe429d2217
+332,Implement. Prog&Practices*,EDUC,6304,10503,Konul Abasli,40,1,7d9add5f-f8bf-53f9-aec9-a55ff1ed3e86
+333,In-company Case Studies,FINC,6104,10189,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+334,Inclusive Education,CIAS,6304,10069,Aysel Beydullayeva,40,1,e3ebddda-398e-5e97-9e25-9d236d3663c5
+335,Inclusive Education,CIAS,6304,10775,Aysel Beydullayeva,25,1,e3ebddda-398e-5e97-9e25-9d236d3663c5
+336,Information Technology Law,PRLW,6301,11131,Elnur Karimov,84,1,14652060-d618-5300-b63a-6c19d58afb13
+337,Inl.Agri-food Mrkt&Qualt. Mgmt,AFCN,6302,11015,,40,0,
+338,Inquiry 1: Reseach Methods,MIDS,5106,10307,Jeyran Aghayeva,25,1,1370642f-0250-5037-9f1f-61317dd95813
+339,Inquiry 1: Reseach Methods,MIDS,5111,10308,Jeyran Aghayeva,41,1,1370642f-0250-5037-9f1f-61317dd95813
+340,Inquiry 1: Reseach Methods*,SOCS,5101,10493,Majid Bayramli,40,1,41f8e4dc-d334-5425-a20e-f218e2fba854
+341,Inquiry 1: Reseach Methods*,SOCS,5101,10963,,40,1,
+342,Int'l Pol. Econ. of Energy,INTA,6314,10815,Ahmad Humbatov,41,1,582e60e3-cd7c-5833-b536-be924315f813
+343,Intellectual Property Law,PRLW,4701,10409,Elnur Karimov,42,2,14652060-d618-5300-b63a-6c19d58afb13
+344,Intellectual Property Law,PRLW,4701,10410,Elnur Karimov,35,2,14652060-d618-5300-b63a-6c19d58afb13
+345,Intellectual Property Law,PRLW,4701,10411,Nazrin Hasanova,42,2,f2889f25-394a-5b20-a578-9e2250834ac4
+346,Intercultural Communication,MCOM,3502,11089,Gulsabah Amirova,41,2,3f4cd48c-3c2e-528c-83d6-24e64580069c
+347,Internat'l Financial Markets,ECON,4717,11099,Amin Babazade,35,2,da17f75d-0a8e-5cc6-b941-f9fd0e527f12
+348,International Business Law,ILLW,4700,10583,Aykhan Dadashov,84,2,25d9674e-95ee-5b4c-96b8-0f5411492ff8
+349,International Business Studies,BUSA,6201,11084,Azra Brankovic,42,2,67825fdf-edcd-5fdf-a7e0-974278db6221
+350,International Economics,ECON,5104,11116,Sarvar Gurbanov,40,1,267e0471-d8c7-5e26-8dd9-6d3c4fe0a209
+351,International Finance,FINC,6110,11164,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+352,International HR Management,GMGT,6302,10795,,42,2,
+353,International Law in Context,ILLW,6302,11130,Juan Rodrigo Labardini Flores,35,2,f0ed7555-7a3d-5aa8-8ea5-3e1a8bc50946
+354,International Security,INTA,6305,10220,Kavus Abushov,25,2,cac0fb1e-53d0-5d1a-be9b-0f6838ad94c5
+355,International Security,POLS,4700,10396,Kavus Abushov,42,2,cac0fb1e-53d0-5d1a-be9b-0f6838ad94c5
+356,International Tax Law,PBLW,6303,11129,,42,2,
+357,International Trade,ECON,3500,10130,Muharrem Yeshilirmak,42,2,62413023-1e9e-5f9b-9dfd-3f3eb382247b
+358,International Trade & Finance,ECON,4802,10142,Sarvar Gurbanov,40,1,267e0471-d8c7-5e26-8dd9-6d3c4fe0a209
+359,International Trade & Finance,ECON,4802,10143,Amin Babazade,41,2,da17f75d-0a8e-5cc6-b941-f9fd0e527f12
+360,Internatn'l Political Economy,POLS,3600,10394,Ali Saqer,85,2,9a65e47f-66eb-565c-9e68-fda2da65fe50
+361,Internatn'l Political Economy,POLS,3600,10395,Ali Saqer,85,2,9a65e47f-66eb-565c-9e68-fda2da65fe50
+362,Intr to Environmental Sciences,SCIE,2400,10422,Anar Gojayev,84,2,2897e57d-910b-51d7-a706-cdfc15ef4825
+363,Intr to Environmental Sciences,SCIE,2400,10423,Anar Gojayev,42,2,2897e57d-910b-51d7-a706-cdfc15ef4825
+364,Intr to Environmental Sciences,SCIE,2400,10424,Anar Gojayev,42,2,2897e57d-910b-51d7-a706-cdfc15ef4825
+365,Intr.toSci.for Agr.&Food Sys.I,FSTC,1100,11221,"Nigar Aghayeva, Farid Ibrahimov, Asaf Omarov",40,2,81e992cd-1928-54e8-9abb-9a2ae86329b1
+366,Intr.toSci.for Agr.&Food Sys.I,FSTC,1100,11238,"Nigar Aghayeva, Farid Ibrahimov, Asaf Omarov",40,2,81e992cd-1928-54e8-9abb-9a2ae86329b1
+367,Intr.toSci.for Agr.&Food Sys.I,FSTC,1100,11239,"Nigar Aghayeva, Farid Ibrahimov, Asaf Omarov",40,4,81e992cd-1928-54e8-9abb-9a2ae86329b1
+368,Intro to Algebraic Topology,MATH,4703,10274,Fuad Hajiyev,25,2,29c74303-aa72-5ea8-adda-df08ba092d64
+369,Intro to Big Data Analytics,INFT,4836,10216,Lala Shahbandayeva,84,2,91137dc8-4f6a-5736-b8ba-f019bfbcaa29
+370,Intro to Big Data Analytics,INFT,4836,10546,Lala Shahbandayeva,84,2,91137dc8-4f6a-5736-b8ba-f019bfbcaa29
+371,Intro to Computer Networks,CSCI,2303,10103,Orkhan Mammadov,36,2,08b14b6a-ccc0-5fa9-872f-47303995b3a9
+372,Intro to Computer Networks,CSCI,2303,11246,Orkhan Mammadov,36,2,08b14b6a-ccc0-5fa9-872f-47303995b3a9
+373,Intro to High-Performance Comp,ENCE,6105,11275,,40,1,
+374,Intro to Homological Algebra,MATH,3609,11156,Rafail Alizada,25,2,091cd526-a5ff-5fb8-9cc3-467fb7634e29
+375,Intro to Software Engineering,CSCI,3509,10108,Kamila Ismayilova,84,2,b694bdce-32b3-5ef0-8372-77b57575ca7d
+376,Intro to Software Engineering,CSCI,3509,10938,Kamila Ismayilova,42,2,b694bdce-32b3-5ef0-8372-77b57575ca7d
+377,Intro. to Urban Sustainability,STEV,2400,11231,,42,1,
+378,Introduction to Economics,ECON,1100,10908,Kamil Mirishov,35,1,12c705c3-9ce2-5cc4-8b8f-747cfd8b79f4
+379,Introduction to Economics,ECON,1100,10909,Vusal Mammadrzayev,35,1,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+380,Introduction to Economics,ECON,1100,10910,Vusal Mammadrzayev,35,1,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+381,Introduction to Economics,ECON,1100,10911,Nargiz Heydarova,35,1,bf100ba2-967e-512f-9567-17c7a2c53ef3
+382,Introduction to Electronics,ENCE,3504,10162,Orkhan Karimzada,42,3,ec0c7568-443c-53ea-a81c-82e9557b26d6
+383,Introduction to Electronics,ENCE,3504,11222,Mehdi Jamalov,84,2,e975f737-709c-531f-98bb-d6c6c3cde9f0
+384,Introduction to Statistics,SOCS,6301,11266,Gunel Alasgarova,41,1,75d0c65d-225d-5f01-aa36-2b1e72b75b81
+385,Labor Economics,ECON,4702,10135,Ali Gunesh,41,2,501d3720-bd77-5582-9104-76b4238dfbdf
+386,Law of  Obligations II*,PRLW,3502,10403,Azad Talibov,85,3,14d7d1a2-cbc9-592a-98e1-cbe4abc99e31
+387,Law of  Obligations II*,PRLW,3502,10404,Azad Talibov,85,3,14d7d1a2-cbc9-592a-98e1-cbe4abc99e31
+388,Law of  Obligations II*,PRLW,3502,10405,Azad Talibov,85,3,14d7d1a2-cbc9-592a-98e1-cbe4abc99e31
+389,Law of  Obligations II*,PRLW,3502,11124,Dunyamin Novruzov,35,3,8b421dff-b242-57af-a530-9ed39dbb4390
+390,Law of Obligations I*,PRLW,2301,10401,Dunyamin Novruzov,42,3,8b421dff-b242-57af-a530-9ed39dbb4390
+391,Law of Obligations I*,PRLW,2301,10402,Aynur Akhundli,40,3,049c1c19-bdac-54a0-b689-6275e437822f
+392,Law of Obligations I*,PRLW,2301,10950,Nijat Rasulzade,84,3,81f420b2-2058-5b36-bb9e-341e784d1efc
+393,Law of Obligations I*,PRLW,2301,10954,Nijat Rasulzade,43,3,81f420b2-2058-5b36-bb9e-341e784d1efc
+394,Leadership & Org. Behaviour,BUSA,6100,10058,Vusal Hasanov,35,2,19711015-bd04-5d5c-ad86-05226e460d16
+395,Leading Educational Org.,EDUC,5200,10150,Samira Hajiyeva,41,1,7fecd0e5-7bf8-5e2e-ab2a-5ead9beed14d
+396,Legal Argumentation & Pleading,PCLW,1100,10915,Nurlan Babayev,21,1,5ae4c0ee-283a-5f0d-8b95-989a74d61bd7
+397,Legal Argumentation & Pleading,PCLW,1100,10916,Zaur Naghiyev,25,1,f1697597-6cd4-523e-8268-bd69477ef7f7
+398,Legal Argumentation & Pleading,PCLW,1100,10917,Ramin Garagurbanli,25,1,26ca4b83-4760-520c-a2da-9b575f403743
+399,Legal Argumentation & Pleading,PCLW,1100,10918,Zaur Naghiyev,25,1,f1697597-6cd4-523e-8268-bd69477ef7f7
+400,Legal Argumentation & Pleading,PCLW,1100,10919,Javid Alakbarov,41,1,17244c34-be36-5946-a015-e9f93f721eeb
+401,Legal History,PBLW,1102,10327,Jala Babazada,35,2,631348f8-202c-5a27-ae99-1369d214da8c
+402,Legal History,PBLW,1102,10328,Jala Babazada,35,2,631348f8-202c-5a27-ae99-1369d214da8c
+403,Legal History,PBLW,1102,10329,Anar Jafarov,35,2,6afaacc6-1800-586d-a0b6-490d20b9185d
+404,Legal History,PBLW,1102,10914,Anar Jafarov,43,2,6afaacc6-1800-586d-a0b6-490d20b9185d
+405,Legal Issues in Education,LAWE,6300,10494,Zahid Mammadov,40,1,ee22362b-8a4b-5a79-a291-3723909f2b53
+406,Legal Research & Writing I*,LRES,2301,10237,Jason Kehoe,21,2,2e6cd185-4cad-5da6-a3de-42a10c97ba6e
+407,Legal Research & Writing I*,LRES,2301,10239,Jason Kehoe,21,2,2e6cd185-4cad-5da6-a3de-42a10c97ba6e
+408,Legal Research & Writing I*,LRES,2301,10240,Paige Carter,25,2,4ca57658-310c-55be-9cf7-6f8d2d5dc1fa
+409,Legal Research & Writing I*,LRES,2301,10550,Paige Carter,25,2,4ca57658-310c-55be-9cf7-6f8d2d5dc1fa
+410,Legal Research & Writing I*,LRES,2301,10951,Jason Kehoe,21,2,2e6cd185-4cad-5da6-a3de-42a10c97ba6e
+411,Legal Research Methods,LRES,5102,10923,Elnur Karimov,35,1,14652060-d618-5300-b63a-6c19d58afb13
+412,Legal Writing & Communication,LRES,5101,10922,,35,2,
+413,Linear Algebra,MATH,3501,10864,"Vugar Musayev, Nigar Mammadzade",287,2,896f75c0-f4a5-5dbd-95c3-a48d9166161d
+414,Linear Algebra,MATH,3501,10865,"Vugar Musayev, Nigar Mammadzade",287,2,896f75c0-f4a5-5dbd-95c3-a48d9166161d
+415,Linear Algebra,MATH,3501,10866,"Vugar Musayev, Nigar Mammadzade",287,2,896f75c0-f4a5-5dbd-95c3-a48d9166161d
+416,Linear Algebra,MATH,3501,10867,"Vugar Musayev, Nigar Mammadzade",287,2,896f75c0-f4a5-5dbd-95c3-a48d9166161d
+417,Linear Algebra,MATH,3501,11270,"Vugar Musayev, Nigar Mammadzade",287,2,896f75c0-f4a5-5dbd-95c3-a48d9166161d
+418,Literature of Azerbaijan,LITR,2302,10233,Shafag Dadashova,42,2,afc85d7c-0fc2-54ca-9307-e95bb8f7cc51
+419,Literature of Azerbaijan,LITR,2302,10234,Shafag Dadashova,43,2,afc85d7c-0fc2-54ca-9307-e95bb8f7cc51
+420,Literature of Azerbaijan,LITR,2302,10235,Shafag Dadashova,85,2,afc85d7c-0fc2-54ca-9307-e95bb8f7cc51
+421,Literature of Azerbaijan,LITR,2302,10236,Rahilya Geybullayeva,43,2,88674e28-87e3-5ab2-b208-40197654f823
+422,Literature of Azerbaijan,LITR,2302,10534,Ramil Ahmadov,43,2,9518be53-9868-5651-b186-dd568c5ac597
+423,Literature of Azerbaijan,LITR,2302,10535,Ramil Ahmadov,43,2,9518be53-9868-5651-b186-dd568c5ac597
+424,Literature of Azerbaijan,LITR,2302,10536,Shafag Dadashova,43,2,afc85d7c-0fc2-54ca-9307-e95bb8f7cc51
+425,Literature of Azerbaijan,LITR,2302,10565,Ramil Ahmadov,43,2,9518be53-9868-5651-b186-dd568c5ac597
+426,Literature of Azerbaijan,LITR,2302,10567,Rahilya Geybullayeva,43,2,88674e28-87e3-5ab2-b208-40197654f823
+427,Literature of Azerbaijan,LITR,2302,11150,Ramil Ahmadov,41,2,9518be53-9868-5651-b186-dd568c5ac597
+428,Machine Learning,CSCI,4734,10551,Samir Mammadov,84,2,d14a9f0f-c4ee-5f59-9f63-84275a28bf4a
+429,Machine Learning,CSCI,4734,10859,Samir Mammadov,35,2,d14a9f0f-c4ee-5f59-9f63-84275a28bf4a
+430,Management Information Systems,MIDS,3600,10301,Hulisi Ogut,42,2,73294420-d959-5751-9b93-9b52b6e5e257
+431,Managerial Accounting,ACCT,3500,10043,Mehriban Ahmadova,43,2,656ae78b-a6b4-540d-af07-9fe448227e37
+432,Managerial Economics,ECON,5101,10145,Ali Gunesh,42,2,501d3720-bd77-5582-9104-76b4238dfbdf
+433,Marketing Management,MRKT,3500,10309,Fatosh Bilgin Bulbul,35,1,b9d840d3-0d3a-56fd-91fa-6c13fba9e3ba
+434,Marketing Management,MRKT,3500,10310,Azra Brankovic,35,2,67825fdf-edcd-5fdf-a7e0-974278db6221
+435,Marketing Management,MRKT,3500,10311,Azra Brankovic,35,2,67825fdf-edcd-5fdf-a7e0-974278db6221
+436,Mass Communication,MCOM,2300,10814,Gulsabah Amirova,85,2,3f4cd48c-3c2e-528c-83d6-24e64580069c
+437,Mass Communication,MCOM,2300,11113,Gulsabah Amirova,85,2,3f4cd48c-3c2e-528c-83d6-24e64580069c
+438,Master's Thesis I,CIAS,6399,10074,Ulviyya Mikailova,41,1,32c69a6f-d130-54c8-8a98-0564de3aa980
+439,Master's Thesis I,CIAS,6399,10075,Konul Abasli,40,1,7d9add5f-f8bf-53f9-aec9-a55ff1ed3e86
+440,Master's Thesis I,CSCI,6998,10117,"Samir Rustamov, Jamaladdin Hasanov, John Burns",40,1,5f49754f-3b52-5a9c-a1f5-45cf71b639ea
+441,Master's Thesis I,EDUC,6399,10155,Ulviyya Mikailova,41,1,32c69a6f-d130-54c8-8a98-0564de3aa980
+442,Master's Thesis I,EDUC,6399,10486,Konul Abasli,40,1,7d9add5f-f8bf-53f9-aec9-a55ff1ed3e86
+443,Master's Thesis I,AFCN,6399,11011,,40,0,
+444,Master's Thesis*,PADM,6499,10958,,40,0,
+445,Masterâ€™s Thesis II,EPEN,6999,10167,"Orkhan Karimzada, Burcu Ramazanli",40,1,c6183c00-858c-504e-847c-6c4cbfc94575
+446,Matching and Mechanism Design,ECON,4710,11071,Azar Abizada,25,1,069bf51c-5fca-520d-8a8b-fb060123addc
+447,Math for Build.Phys&Struc.Dsgn,MATH,3508,11189,Nigar Aghayeva,42,2,a456acad-6b6f-59dc-95cb-bfb5825a10c0
+448,Mathematical Analysis I,MATH,2301,10527,Samin Malik,84,4,a0ae6684-e12e-5073-b0b6-d946e9fe98e2
+449,Mathematical Analysis II,MATH,3503,10874,Javanshir Azizov,84,2,cf406f3f-f1ba-59f6-a793-2a292890560f
+450,Mathematical Statistics I,STAT,2311,10462,Samir Orujov,41,2,c7320e64-46c1-5289-991e-7f7e743d2f09
+451,Mathematical Statistics I,STAT,2311,10463,Samir Orujov,42,2,c7320e64-46c1-5289-991e-7f7e743d2f09
+452,Mathematical Statistics I,STAT,2311,10464,Samir Orujov,42,2,c7320e64-46c1-5289-991e-7f7e743d2f09
+453,Mathematical Statistics I,STAT,2311,11259,Tural Huseynov,40,2,7ac365cb-fe30-542e-b08c-c807328f8261
+454,Mathematics & Statistics,MATH,2308,10984,Nigar Aghayeva,25,2,a456acad-6b6f-59dc-95cb-bfb5825a10c0
+455,Mathematics & Statistics,MATH,2308,10992,,40,2,
+456,Mathematics & Statistics,MATH,2308,11218,Nigar Aghayeva,40,2,a456acad-6b6f-59dc-95cb-bfb5825a10c0
+457,Mathematics for Economics,MATH,3500,10269,Farkhad Huseynov,25,2,0b643d64-2834-5f72-9e5b-8726f17474d5
+458,Mathematics for Economics,MATH,3500,10270,Farkhad Huseynov,25,2,0b643d64-2834-5f72-9e5b-8726f17474d5
+459,Mathmtcl Found. of Cryptograpy,MATH,4702,10528,Vugar Musayev,25,2,82b6d49f-f90f-5628-86c9-24256e30a9ea
+460,Media & Communication,SOCI,4700,10811,Tatiana Ravalli,84,2,e9b7b360-4e10-544c-b6b3-ce55d953654a
+461,Media & Communication,SOCI,4700,11023,Neda Salahshour,41,2,830872a4-2fce-525e-aedf-deeb2a319c3d
+462,Media & Communication,SOCI,4700,11112,Lala Kishiyeva,43,2,fd3b9522-3ba0-5e7c-bc7c-a91ab52ae9c7
+463,Media & Culture,SOCS,3601,11134,Aytan Hajiyeva,84,2,819b1007-0162-5408-b31d-55b0e1f21583
+464,Methods of Math Problem Solv.,MATH,3505,10621,Yagub Aliyev,20,2,b7d4b6e2-d945-5897-8e4d-131f8ace8fe8
+465,Microbi.Applied to Plant Prod.,AGMB,3500,11215,Saida Aliyeva,40,6,a414d06f-fa49-55e0-9af3-be21a03155a7
+466,Microcntrl: Interf.&Programm.,ENCE,4709,11137,Alexzander Farrall,25,2,5d525be5-1f50-5e34-8f9b-f7150e8d4b27
+467,Mobile Robotics,ENCE,4833,10856,Alexzander Farrall,25,2,5d525be5-1f50-5e34-8f9b-f7150e8d4b27
+468,Modern World History,HIST,2403,10809,Murad Guliyev,84,1,87b923e8-c9cc-5f65-9d1c-e4bdcb8033af
+469,Modern World History,HIST,2403,10810,Jeyhun Rzayev,84,2,ebee1dbb-6db2-56e3-879f-f17890514403
+470,Modern World History,HIST,2403,10944,Murad Guliyev,84,2,87b923e8-c9cc-5f65-9d1c-e4bdcb8033af
+471,"Money, Banking & Fin. Markets",ECON,4700,10134,Aysel Bandad,43,2,3f493b63-3e73-586f-9e28-5291cc54ad93
+472,Moot Court Competitions II,ILLW,4801,11029,Juan Rodrigo Labardini Flores,20,1,f0ed7555-7a3d-5aa8-8ea5-3e1a8bc50946
+473,Moral & Political Philosophy,PHIL,3500,10360,Namig Abuzarov,85,2,42f25417-ab00-5578-90d8-b931052deaec
+474,Moral & Political Philosophy,PHIL,3500,10361,Anar Jafarov,35,2,6afaacc6-1800-586d-a0b6-490d20b9185d
+475,Moral & Political Philosophy,PHIL,3500,10362,Anar Jafarov,41,2,6afaacc6-1800-586d-a0b6-490d20b9185d
+476,My ADA,PDEV,901,10642,Elchin Rizayev,40,1,df88ac38-b37d-54bf-95b5-5ba0010fecbe
+477,My ADA,PDEV,901,10643,Elchin Rizayev,40,1,df88ac38-b37d-54bf-95b5-5ba0010fecbe
+478,My ADA,PDEV,901,10644,Elchin Rizayev,40,1,df88ac38-b37d-54bf-95b5-5ba0010fecbe
+479,My ADA,PDEV,901,10645,Elchin Rizayev,40,1,df88ac38-b37d-54bf-95b5-5ba0010fecbe
+480,My ADA,PDEV,901,10646,Elchin Rizayev,40,1,df88ac38-b37d-54bf-95b5-5ba0010fecbe
+481,National Security Law,PBLW,4706,11212,Taghi Eynullayev,25,1,365728e7-8075-5b81-bb08-3ef6823ce3ab
+482,Nationalism in World Politics,INTA,4705,11248,,41,2,
+483,Natural Language Precessing,CSCI,4702,11155,Abbas Aliyev,25,2,09972d4a-4965-5c0e-a79b-5f4843895467
+484,Non-Profit Management,PUBA,4704,11108,Sabina Alakbarova,85,2,a25dcf2f-27a9-5f37-9b23-8d63471a07b1
+485,Numerical Analysis,MATH,4700,10273,Rza Mustafayev,41,1,a888e8f6-bedc-5078-8ef7-1a56b2aa9fd5
+486,Operations Management,MGMS,3500,10287,Emin Ilyas,35,2,c8c33c5b-cb8a-518b-9010-89987301c722
+487,Operations Management,MGMS,3500,10288,Emin Ilyas,35,2,c8c33c5b-cb8a-518b-9010-89987301c722
+488,Operations Management,MGMS,3500,10289,Emin Ilyas,35,2,c8c33c5b-cb8a-518b-9010-89987301c722
+489,Operations Management,MGMS,6300,10290,Emin Ilyas,42,2,c8c33c5b-cb8a-518b-9010-89987301c722
+490,Ordinary Different'l Equations,MATH,2305,10264,Elchin Hasanalizade,42,2,ac3d7180-b8e3-5445-b0dd-a591dda8e8e1
+491,Organizational Behavior,GMGT,5103,10198,Hayfaa Tlaiss,85,2,d583e752-04e8-5cdd-bdc9-8cc14f260e49
+492,Organizational Behavior,MGMT,2300,11074,Hayfaa Tlaiss,41,2,d583e752-04e8-5cdd-bdc9-8cc14f260e49
+493,Organizational Behavior,MGMT,2300,11075,Hayfaa Tlaiss,41,2,d583e752-04e8-5cdd-bdc9-8cc14f260e49
+494,Organizational Behavior,MGMT,2300,11076,,84,2,
+495,Organizational Behavior,PUBA,2400,11103,Vener Garayev,84,2,ea92b5c7-9b93-54f6-8e4f-10824952af39
+496,Organizational Behavior,PUBA,2400,11104,Vener Garayev,84,2,ea92b5c7-9b93-54f6-8e4f-10824952af39
+497,Organizational Design,GMGT,6301,10793,Kanan Karimli,42,2,bc38e97a-b1a6-5e0e-be5b-4340fc0d9d55
+498,Peace & Conflict Resolution,INTA,4702,11102,Lala Jumayeva,41,2,aedd19dc-8fcf-5cc8-b35e-011e44b40c69
+499,Physics,PHYS,2302,10985,Igbala Veysalzada,25,2,da1c1668-c133-5293-93e2-ff59101eaf80
+500,Physics,PHYS,2302,11209,Igbala Veysalzada,40,2,da1c1668-c133-5293-93e2-ff59101eaf80
+501,Physics,PHYS,2302,11219,Farid Ibrahimov,25,2,5fc5f33c-57f4-5220-8482-b4f2b4c52d30
+502,Physics I,PHYS,1201,10363,Elnur Hajiyev,43,2,9e8f554c-c7d0-59d0-bff6-5d6fd46c7958
+503,Physics I,PHYS,1201,10367,Gulmammad Mammadov,43,2,5d824c1e-26d8-5b45-9756-e4db4c74acea
+504,Physics I,PHYS,1201,10878,Gulmammad Mammadov,35,2,5d824c1e-26d8-5b45-9756-e4db4c74acea
+505,Physics I,PHYS,1201,10880,Gulmammad Mammadov,42,2,5d824c1e-26d8-5b45-9756-e4db4c74acea
+506,Physics I,PHYS,1201,11151,Elnur Hajiyev,43,2,9e8f554c-c7d0-59d0-bff6-5d6fd46c7958
+507,Physics I,PHYS,1201,11152,Elnur Hajiyev,42,2,9e8f554c-c7d0-59d0-bff6-5d6fd46c7958
+508,Physics I,PHYS,1201,11153,Elnur Hajiyev,84,2,9e8f554c-c7d0-59d0-bff6-5d6fd46c7958
+509,Physics I Lab,PHYS,1201L,10886,Wisam Al-Dayyeni,43,1,c3925b1c-8173-5c05-9e9a-d74ae33f7657
+510,Physics I Lab,PHYS,1201L,10887,Wisam Al-Dayyeni,43,1,c3925b1c-8173-5c05-9e9a-d74ae33f7657
+511,Physics I Lab,PHYS,1201L,10888,Said Pashayev,43,1,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+512,Physics I Lab,PHYS,1201L,10889,Said Pashayev,35,1,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+513,Physics I Lab,PHYS,1201L,10940,Said Pashayev,42,1,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+514,Physics I Lab,PHYS,1201L,10941,Said Pashayev,41,1,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+515,Physics I Lab,PHYS,1201L,10942,Said Pashayev,41,1,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+516,Physics II,PHYS,2402,10873,Said Pashayev,41,3,25a42cff-26bc-5da6-a371-4cbdf6d2e698
+517,Pol.for Sustainable Food Syst.,AFCN,6303,11014,,40,0,
+518,Policy Analysis,PUBA,3602,10418,Fidan Sideifzada,84,2,23af76a9-7946-5584-817b-4864d32c0ef8
+519,Policy Analysis & Prog.Evaluat,PUBA,6300,10421,,35,1,
+520,Political Communication,MCOM,4706,10286,Neda Salahshour,41,2,830872a4-2fce-525e-aedf-deeb2a319c3d
+521,Political Risk Analysis,POLS,6303,11087,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+522,Political Theory,POLS,2300,10390,Daniel Pommier,84,2,b6945aea-f789-5db1-9982-6844266f37bd
+523,Political Theory,POLS,2300,10391,Daniel Pommier,85,2,b6945aea-f789-5db1-9982-6844266f37bd
+524,Pre-Calculus,MATH,1100,10242,Yagut Aliyeva,42,2,3f8f0cb7-9a98-53e5-83c3-2a48ec2ee427
+525,Pre-Calculus,MATH,1100,10243,Fuad Aliyev,42,2,43f24685-4136-561b-ba03-96335c7674d1
+526,Pre-Calculus,MATH,1100,10244,Yagut Aliyeva,42,2,3f8f0cb7-9a98-53e5-83c3-2a48ec2ee427
+527,Pre-Calculus,MATH,1100,10245,Fuad Aliyev,42,2,43f24685-4136-561b-ba03-96335c7674d1
+528,Pre-Calculus,MATH,1100,10251,Shamil Akhundov,43,2,3bbc614a-8a6b-53c3-9f2f-2dca1d1ed40c
+529,Pre-Calculus,MATH,1100,10252,Fuad Aliyev,42,2,43f24685-4136-561b-ba03-96335c7674d1
+530,Pre-Calculus,MATH,1100,10253,Yagut Aliyeva,42,2,3f8f0cb7-9a98-53e5-83c3-2a48ec2ee427
+531,Pre-Calculus,MATH,1100,10259,Shamil Akhundov,85,2,3bbc614a-8a6b-53c3-9f2f-2dca1d1ed40c
+532,Pre-Calculus,MATH,1100,10260,Yagut Aliyeva,42,2,3f8f0cb7-9a98-53e5-83c3-2a48ec2ee427
+533,Pre-Calculus,MATH,1100,10261,Shamil Akhundov,42,2,3bbc614a-8a6b-53c3-9f2f-2dca1d1ed40c
+534,Pre-Calculus,MATH,1100,10262,Shamil Akhundov,42,2,3bbc614a-8a6b-53c3-9f2f-2dca1d1ed40c
+535,Princ. of Distributed Systems,INFT,3507,10212,Emil Abbasov,30,2,9c44e5b9-b7fb-5f6e-a4e9-1bbc984f8acb
+536,Principles of Economics I,ECON,1103,10121,Narmina Rustamova,41,2,dfae7182-e581-59a9-9272-201cdc0f4991
+537,Principles of Economics I,ECON,1103,10122,Narmina Rustamova,41,2,dfae7182-e581-59a9-9272-201cdc0f4991
+538,Principles of Economics I,ECON,1103,10123,Narmina Rustamova,42,2,dfae7182-e581-59a9-9272-201cdc0f4991
+539,Principles of Economics I,ECON,1103,10124,Narmina Rustamova,42,2,dfae7182-e581-59a9-9272-201cdc0f4991
+540,Principles of Economics I,ECON,1103,10125,Elkin Nurmammadov,84,2,b5585c7e-c8b7-562f-b05f-c54a7faa5aeb
+541,Principles of Economics I,ECON,1103,11273,Narmina Rustamova,85,2,dfae7182-e581-59a9-9272-201cdc0f4991
+542,Principles of Economics II,ECON,2101,10848,Aysel Bandad,35,2,3f493b63-3e73-586f-9e28-5291cc54ad93
+543,Principles of Economics II,ECON,2101,10849,Ali Gunesh,42,2,501d3720-bd77-5582-9104-76b4238dfbdf
+544,Principles of Economics II,ECON,2101,10850,Aysel Bandad,35,2,3f493b63-3e73-586f-9e28-5291cc54ad93
+545,Principles of Economics II,ECON,2101,10851,Muharrem Yeshilirmak,43,2,62413023-1e9e-5f9b-9dfd-3f3eb382247b
+546,Principles of Economics II,ECON,2101,10852,Muharrem Yeshilirmak,25,2,62413023-1e9e-5f9b-9dfd-3f3eb382247b
+547,Principles of Economics*,ECON,5107,11121,Sarvar Gurbanov,40,1,267e0471-d8c7-5e26-8dd9-6d3c4fe0a209
+548,Principles of Finance,FINC,2400,11125,Fateh Israfilzada,84,1,d61dcac2-8e2d-5f03-ac81-5ea76bdf6173
+549,Principles of Finance,FINC,2400,11127,Amin Babazade,36,1,da17f75d-0a8e-5cc6-b941-f9fd0e527f12
+550,Principles of Finance,FINC,2400,11128,Nargiz Heydarova,84,2,bf100ba2-967e-512f-9567-17c7a2c53ef3
+551,Principles of Finance,FINC,2400,11253,Omar Farooq,42,2,01ac02bf-e71f-5d33-83b9-e9ff93c5851f
+552,Principles of Info. Systems,SITE,1101,10425,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+553,Principles of Info. Systems,SITE,1101,10426,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+554,Principles of Info. Systems,SITE,1101,10428,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+555,Principles of Info. Systems,SITE,1101,10429,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+556,Principles of Info. Systems,SITE,1101,10430,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+557,Principles of Info. Systems,SITE,1101,11225,Ismayil Shahaliyev,550,2,7e73f572-53a3-5731-b992-58343f828b8f
+558,Principles of Macroeconomics,ECON,1202,11251,Samir Veliev,35,2,98f4b347-ef02-5e2d-9f99-b256734c2066
+559,Principles of Microeconomics,ECON,1101,10509,Nargiz Heydarova,42,2,bf100ba2-967e-512f-9567-17c7a2c53ef3
+560,Principles of Microeconomics,ECON,1101,10510,Nargiz Heydarova,84,2,bf100ba2-967e-512f-9567-17c7a2c53ef3
+561,Principles of Microeconomics,ECON,1101,10947,Nargiz Heydarova,42,2,bf100ba2-967e-512f-9567-17c7a2c53ef3
+562,Principles of Microeconomics,ECON,1101,11250,Vusal Mammadrzayev,49,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+563,Private Equity,FINC,6106,10191,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+564,Private Equity&Venture Capital,FINC,4710,11073,Kheyransa Musayeva,42,1,6144a167-f529-5d3b-af3c-6a34a01e61b8
+565,Probability & Statistics,MATH,2406,10268,Ruslan Muslumov,85,2,ab5f9a76-9cab-5937-a42d-a5ac6e3909d5
+566,Probability & Statistics,MATH,2406,10869,Ruslan Muslumov,85,2,ab5f9a76-9cab-5937-a42d-a5ac6e3909d5
+567,Probability & Statistics,MATH,2406,10870,Ruslan Muslumov,85,2,ab5f9a76-9cab-5937-a42d-a5ac6e3909d5
+568,Probability & Statistics,MATH,2406,10871,Ruslan Muslumov,85,2,ab5f9a76-9cab-5937-a42d-a5ac6e3909d5
+569,Probability & Statistics,MATH,2406,11149,Humbat Aliyev,43,1,d8081724-59bc-5ff5-8584-a07c2ddbb1f6
+570,Problems & Processes in ConstL,PBLW,5101,10920,Javid Gadirov,42,2,dab0e8b8-b9d8-5da1-9edb-f7e8067d575f
+571,Procurement,MGMS,4702,10998,Emin Sadigov,40,2,4e76d3cb-49bf-5f4f-a794-894a8066c955
+572,Programming Principles I,CSCI,1101,10520,Emil Abbasov,36,2,9c44e5b9-b7fb-5f6e-a4e9-1bbc984f8acb
+573,Programming Principles I,CSCI,1101,10898,Minura Hajisoy,36,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+574,Programming Principles I,CSCI,1101,10899,Emil Abbasov,36,2,9c44e5b9-b7fb-5f6e-a4e9-1bbc984f8acb
+575,Programming Principles I,CSCI,1101,10900,Minura Hajisoy,43,2,c17ab68d-d51e-5cc1-a74e-1043e5b87a16
+576,Programming Principles I,CSCI,1101,10901,Azar Hasanzada,35,2,d2131799-f002-5475-949b-037f1a51dfe7
+577,Programming Principles I,CSCI,1101,10902,Azar Hasanzada,42,2,d2131799-f002-5475-949b-037f1a51dfe7
+578,Programming Principles I,CSCI,1101,10903,Kamila Ismayilova,43,2,b694bdce-32b3-5ef0-8372-77b57575ca7d
+579,Programming Principles I,CSCI,1101,10943,Kamila Ismayilova,43,2,b694bdce-32b3-5ef0-8372-77b57575ca7d
+580,Programming Principles I,CSCI,1101,11160,Abbas Aliyev,42,2,09972d4a-4965-5c0e-a79b-5f4843895467
+581,Programming Principles I,CSCI,1101,11161,Azar Aliyev,85,2,8a4d4160-19df-5ccc-8701-17719b453e8c
+582,Project Management,PUBA,4706,11109,Ulviyya Mehraliyeva,41,1,5b9512ac-20f6-596e-8bb1-72e9e6d88814
+583,Project Management,PUBA,4706,11249,Vusal Hasanov,49,2,19711015-bd04-5d5c-ad86-05226e460d16
+584,Proseminar in Educat'nl Ldrshp,EDUC,5100,10149,Vafa Yunusova,41,1,3984b9d4-4aa3-5663-b54c-83a0613ae22c
+585,Proseminar in Educat'nl Ldrshp,EDUC,5100,10483,Konul Abasli,40,1,7d9add5f-f8bf-53f9-aec9-a55ff1ed3e86
+586,Pub. Cons. Project - Capstone,POLS,4890,11171,Azar Babayev,40,1,bf173ff9-b8c3-5b6c-86e5-2664e8cf3a91
+587,Pub. Cons. Project - Capstone,PUBA,4890,11172,Azar Babayev,40,1,bf173ff9-b8c3-5b6c-86e5-2664e8cf3a91
+588,Publ. Pol. & Strat.-Capstone*,PADM,6490,10320,,40,0,
+589,Public Administration & Mgmt,PADM,5101,10319,Vener Garayev,41,1,ea92b5c7-9b93-54f6-8e4f-10824952af39
+590,Public Administration & Mgmt*,PADM,5100,10533,Anar Valiyev,40,6,fe7602cb-96e5-542a-b0c5-c4393d1e95fc
+591,Public Affairs & Governance,PADM,1101,10315,Anar Valiyev,84,2,fe7602cb-96e5-542a-b0c5-c4393d1e95fc
+592,Public Affairs & Governance,PADM,1101,10812,Anar Valiyev,84,2,fe7602cb-96e5-542a-b0c5-c4393d1e95fc
+593,Public Budgeting & Finance,FINC,6300,10821,Orkhan Nadirov,42,1,c669cf72-8fb4-5db3-aadd-a1bce80131f6
+594,Public Budgeting & Finance*,FINC,5202,11122,Orkhan Nadirov,40,6,c669cf72-8fb4-5db3-aadd-a1bce80131f6
+595,Public Economics,ECON,5106,11119,Amin Babazade,41,1,da17f75d-0a8e-5cc6-b941-f9fd0e527f12
+596,Public International Law,ILLW,3500,10206,Zeynab Guluzada,43,2,944f3566-f0f1-585a-89bf-26ca1c86449d
+597,Public International Law,ILLW,3500,10207,Farid Ahmadov,85,2,287d3f43-35c5-5e0f-b5ea-e37a260b478b
+598,Public International Law,ILLW,3500,10501,Nihad Huseynov,35,2,f9a707d1-a8af-5cf9-af48-32f48eee7e38
+599,Public International Law,ILLW,3500,10966,Juan Rodrigo Labardini Flores,42,2,f0ed7555-7a3d-5aa8-8ea5-3e1a8bc50946
+600,Public Law,LAWP,2300,10226,Zhanat Alimanov,84,2,9b972616-12e7-52b7-9e7f-ac5d26534a1d
+601,Public Relations,PADM,3500,11114,Tatiana Ravalli,43,2,e9b7b360-4e10-544c-b6b3-ce55d953654a
+602,Public Speaking & Persuasion,COMM,1200,10076,Aygun Mammadova,25,2,01693a07-3eb7-5010-80d3-bb053fcb0ae5
+603,Public Speaking & Persuasion,COMM,1200,10077,Aygun Mammadova,41,2,01693a07-3eb7-5010-80d3-bb053fcb0ae5
+604,Public Speaking & Persuasion,COMM,1200,10078,Fizza Abizada,25,2,541cfedd-7faa-5597-837f-a150a3afffb4
+605,Public Speaking & Persuasion,COMM,1200,10079,Fizza Abizada,25,2,541cfedd-7faa-5597-837f-a150a3afffb4
+606,Public Speaking & Persuasion,COMM,1200,10080,Fizza Abizada,25,2,541cfedd-7faa-5597-837f-a150a3afffb4
+607,Public Speaking & Persuasion,COMM,1200,10081,Fizza Abizada,25,2,541cfedd-7faa-5597-837f-a150a3afffb4
+608,Public Speaking & Persuasion,COMM,1200,10082,Zarifa Mammadli,25,2,9d5c4e22-6611-5da9-b0db-c56409a34dd0
+609,Public Speaking & Persuasion,COMM,1200,10083,Zarifa Mammadli,25,2,9d5c4e22-6611-5da9-b0db-c56409a34dd0
+610,Public Speaking & Persuasion,COMM,1200,10084,Zarifa Mammadli,25,2,9d5c4e22-6611-5da9-b0db-c56409a34dd0
+611,Public Speaking & Persuasion,COMM,1200,10085,Aysel Abbasova,25,2,e09b248a-8269-58a8-b0dd-16201c2c3193
+612,Public Speaking & Persuasion,COMM,1200,10086,Zumrud Babazada,25,2,0207be82-148b-5936-9ba4-05b643075786
+613,Public Speaking & Persuasion,COMM,1200,10087,,25,2,
+614,Public Speaking & Persuasion,COMM,1200,10088,Khataya Babayeva,25,2,bb695292-dfdd-546a-b124-7d14bb8fd36b
+615,Public Speaking & Persuasion,COMM,1200,10089,,25,2,
+616,Public Speaking & Persuasion,COMM,1200,10090,Zarifa Mammadli,25,2,9d5c4e22-6611-5da9-b0db-c56409a34dd0
+617,Public Speaking & Persuasion,COMM,1200,10092,Khataya Babayeva,25,2,bb695292-dfdd-546a-b124-7d14bb8fd36b
+618,Public Speaking & Persuasion,COMM,1200,10093,Aygun Mammadova,25,2,01693a07-3eb7-5010-80d3-bb053fcb0ae5
+619,Public Speaking & Persuasion,COMM,1200,10559,,25,2,
+620,Public Speaking & Persuasion,COMM,1200,10584,,25,2,
+621,Public Speaking & Persuasion,COMM,1200,10585,Zarifa Mammadli,25,2,9d5c4e22-6611-5da9-b0db-c56409a34dd0
+622,Public Speaking & Persuasion,COMM,1200,10630,Fidan Guvvatli,20,2,f5eb7094-1418-5476-9965-acab97d85483
+623,Public Speaking & Persuasion,COMM,1200,10635,,25,2,
+624,Public Speaking & Persuasion,COMM,1200,11022,Fizza Abizada,25,2,541cfedd-7faa-5597-837f-a150a3afffb4
+625,Quality Mngmt in Food Industry,FDTC,2300,10989,Matilde Tura,25,5,aa5114c5-1549-521f-895c-50bd15960fe0
+626,Quant&Qual Methods in Soc.Sci.,SOCS,5104,11165,"Anar Valiyev, Tural Yusifzada",25,2,5f011809-cfa4-5217-9320-74f2e99bdcf3
+627,Real Estate Finance,FINC,4711,10927,Gunel Musayeva,35,1,238b0cff-45bd-524d-9993-b06d9d420819
+628,Reporting & News Writing,MCOM,3511,11092,Mohamed Osman Elsayed Mukhtar,35,2,d18f4df3-d3e1-5b1f-aba2-d9d0d55d94b9
+629,Repr.of Built Envr.&OpenSpaces,REPR,2400,11186,,20,3,
+630,Research Methods,MIDS,2401,10296,Lala Jumayeva,85,2,aedd19dc-8fcf-5cc8-b35e-011e44b40c69
+631,Research Methods,MIDS,2401,10297,Yulia Aliyeva,40,2,f064cf53-fdd6-51c6-8708-107aa4ef344c
+632,Research Methods,MIDS,2401,10298,Yulia Aliyeva,40,2,f064cf53-fdd6-51c6-8708-107aa4ef344c
+633,Research Methods,MIDS,2401,10299,Yulia Aliyeva,40,2,f064cf53-fdd6-51c6-8708-107aa4ef344c
+634,Research Methods,MIDS,5101,10304,Fidan Sideifzada,35,1,23af76a9-7946-5584-817b-4864d32c0ef8
+635,Research Methods,MIDS,5101,10305,Fidan Sideifzada,41,1,23af76a9-7946-5584-817b-4864d32c0ef8
+636,Research Methods,MIDS,5100,11083,Turan Naghiyeva,42,2,f05bc4d2-fa3f-559f-9d72-264d6f42e50c
+637,Research Methods,MIDS,2401,11252,Sabina Taghiyeva,43,1,da204d41-a164-529e-951e-27e8832a286f
+638,Research Methods II,MIDS,3502,10300,Vusal Mammadrzayev,42,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+639,Research Methods II,MIDS,3502,11096,Vusal Mammadrzayev,42,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+640,Research Methods II,MIDS,3502,11097,Vusal Mammadrzayev,41,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+641,Research Methods II,MIDS,3502,11098,Vusal Mammadrzayev,43,2,93d88bb4-fded-5a3f-82d6-b34e61f00ddf
+642,Research Methods for HRM,MIDS,5103,10499,Turan Naghiyeva,40,3,f05bc4d2-fa3f-559f-9d72-264d6f42e50c
+643,Research Methods*,SOCS,5102,10456,Vener Garayev,40,6,ea92b5c7-9b93-54f6-8e4f-10824952af39
+644,Research Seminar,PADM,6350,10517,Lala Jumayeva,41,1,aedd19dc-8fcf-5cc8-b35e-011e44b40c69
+645,Research Seminar,POLS,6350,10816,Azar Babayev,25,1,bf173ff9-b8c3-5b6c-86e5-2664e8cf3a91
+646,Respon&Practical AI Use in Edu,WRIT,6300,11067,Matt Aimes,25,1,ed93ac16-2f7c-5aed-b9f4-8ad08efc524f
+647,Russian Politics,INTA,6312,10817,Farkhad Aliyev,35,1,3d35e844-b3c6-5bab-be48-43f459443a21
+648,Science & Tchnlgy of Materials,MENG,3502,10877,,41,4,
+649,Senior Design Project I,SITE,4790,10434,"Samir Rustamov, Jamaladdin Hasanov, Pasha Pashazade, John Burns, Alexzander Farrall",40,1,ec6c2a04-9be2-5c1d-9403-84bc4af80444
+650,Senior Externship,PDEV,4800,10968,Rashad Ibadov,40,1,ef7376c2-9e33-59d5-9aaf-709fb1c080a9
+651,Signal Processing,ENCE,4710,11226,Pasha Pashazade,84,2,a467edd8-d81d-5685-b262-bc86d9c53481
+652,Social Protection Law*,PBLW,4702,10341,Farida Aslanova,41,2,300f555d-2406-54cc-9d00-3ceb7820c474
+653,Spatial Analys.&Mapping Studio,URAN,2400,11182,,20,1,
+654,Spatial Analys.&Mapping Studio,URAN,2400,11183,,20,1,
+655,Spcl Funct. of Math. Physics,MATH,3507,11245,Natig Atakishiyev,43,2,988a457c-e383-50f9-9141-58eec07df7d1
+656,State & Politics,POLS,1200,10385,Bairam Akhundov,42,2,e376bdff-aa1a-53ac-b11c-f75a1304aaad
+657,State & Politics,POLS,1200,10386,Azad Garibov,84,2,6b6b0153-3a0b-5269-a649-fc3b26c50917
+658,State & Politics,POLS,1200,10387,Bairam Akhundov,42,2,e376bdff-aa1a-53ac-b11c-f75a1304aaad
+659,State & Politics,POLS,1200,10388,Bairam Akhundov,84,2,e376bdff-aa1a-53ac-b11c-f75a1304aaad
+660,State & Politics,POLS,1200,10389,Bairam Akhundov,85,2,e376bdff-aa1a-53ac-b11c-f75a1304aaad
+661,Strategic Cost Management,ACCT,5102,11242,Zahid Gadimli,40,1,0db624d4-6e3e-5dc6-a633-4b5646113bf8
+662,Strategic Management,SMGT,4700,10435,Aytakin Huseynova,35,1,00ddca4f-cafb-5b6d-bb7e-e863d814d650
+663,Strategic Management,SMGT,4700,10436,Rufat Mammadov,41,2,26f74927-b0cd-530f-824b-78b1387e5145
+664,Strategic Management,SMGT,4700,10437,Rufat Mammadov,41,2,26f74927-b0cd-530f-824b-78b1387e5145
+665,Sustainable Development,SOCS,2300,11135,Ali Saqer,41,2,9a65e47f-66eb-565c-9e68-fda2da65fe50
+666,Sustainable Energy Technolog.,EPEN,6502,10639,Orkhan Karimzada,35,1,ec0c7568-443c-53ea-a81c-82e9557b26d6
+667,Tax Law*,PBLW,4700,10337,Altay Mustafayev,42,2,62ee1dc0-d260-5a03-938d-f7e7daaf7151
+668,Tax Law*,PBLW,4700,10338,Altay Mustafayev,43,2,62ee1dc0-d260-5a03-938d-f7e7daaf7151
+669,Tax Law*,PBLW,4700,10339,Altay Mustafayev,84,2,62ee1dc0-d260-5a03-938d-f7e7daaf7151
+670,Taxation,TAXT,4701,10467,Elmir Huseynov,42,1,8e1c6621-8b23-550d-91ad-8f0343f49cd0
+671,Teacher Leadership,CIAS,6305,10071,Samira Hajiyeva,25,1,7fecd0e5-7bf8-5e2e-ab2a-5ead9beed14d
+672,Teaching  Strategy-Capstone I,CIAS,6390,10072,Vafa Yunusova,25,1,3984b9d4-4aa3-5663-b54c-83a0613ae22c
+673,Teaching  Strategy-Capstone I,CIAS,6390,10073,,40,1,
+674,Theoretical Problems in Law,PBLW,5102,10921,Rashad Ibadov,42,2,ef7376c2-9e33-59d5-9aaf-709fb1c080a9
+675,Theories of Int'l Relations,POLS,5101,10398,Ali Saqer,25,1,9a65e47f-66eb-565c-9e68-fda2da65fe50
+676,Thucydides & Geopolitics,INTA,6319,11118,Damjan Krnjevic Miskovic,35,1,d43e6b61-cae2-5883-bdb4-94dfb0c38d73
+677,Topics in International Law,LAWI,4703,10926,Zhanat Alimanov,35,2,9b972616-12e7-52b7-9e7f-ac5d26534a1d
+678,Typol.Char.of Arch.&Urb.Morph,AUTM,2300,10978,Angel Cordero Ampuero,42,2,a7b144c4-8ef4-51c8-8742-7afabbfc82b7
+679,Unit Operations & Applications,FSTC,3500,11207,,39,2,
+680,Urban & Planning History,HCIT,2400,11184,,42,2,
+681,Urbanism,URPL,3500,11192,,42,2,
+682,Web & Mobile I,INFT,2302,10210,Nuraddin Sadili,24,2,06f029ce-ff8a-5058-a13b-faec7577c200
+683,Web & Mobile I,INFT,2302,10211,Nuraddin Sadili,36,2,06f029ce-ff8a-5058-a13b-faec7577c200
+684,Web & Mobile I,INFT,2302,11143,Nuraddin Sadili,24,2,06f029ce-ff8a-5058-a13b-faec7577c200
+685,Winter School: Made in Italy,BUSA,6302,11088,Fidan Mehdiyeva-Musayeva,40,1,b2465c92-5c4e-5db6-837e-debb8393140b
+686,World Politics,POLS,1101,10806,Mark McAdam,84,2,45cddbe9-796b-582e-a0ba-82a68e6638d6
+687,World Politics,POLS,1101,11006,Mark McAdam,42,2,45cddbe9-796b-582e-a0ba-82a68e6638d6
+688,Writing & Info Literacy I,WRIT,1101,10001,,20,2,
+689,Writing & Info Literacy I,WRIT,1101,10002,,20,2,
+690,Writing & Info Literacy I,WRIT,1101,10003,Sabina Huseynova,20,2,4c3c0d70-b48c-5fab-bb0a-ee1920070a98
+691,Writing & Info Literacy I,WRIT,1101,10005,Ruhiyya Mustafayeva,21,2,d2d88461-0e59-50ca-ad7b-7a47b6d11a04
+692,Writing & Info Literacy I,WRIT,1101,10006,Sabina Huseynova,20,2,4c3c0d70-b48c-5fab-bb0a-ee1920070a98
+693,Writing & Info Literacy I,WRIT,1101,10007,Antony Jose,25,2,3f024b78-f189-566c-89bb-c4b43b0e812d
+694,Writing & Info Literacy I,WRIT,1101,10008,Antony Jose,25,2,3f024b78-f189-566c-89bb-c4b43b0e812d
+695,Writing & Info Literacy I,WRIT,1101,10009,Aynur Aghazade,20,2,686580b2-bff8-59ef-b006-56ade4725109
+696,Writing & Info Literacy I,WRIT,1101,10010,Aynur Aghazade,20,2,686580b2-bff8-59ef-b006-56ade4725109
+697,Writing & Info Literacy I,WRIT,1101,10011,Sevil Aghayeva,21,2,e4579df7-773b-5f7e-8f3b-a3ec720604f2
+698,Writing & Info Literacy I,WRIT,1101,10012,Afag Mustafayeva,20,2,c2173f81-ca85-50e5-bd7c-a41aadd9a022
+699,Writing & Info Literacy I,WRIT,1101,10013,Sevil Aghayeva,25,2,e4579df7-773b-5f7e-8f3b-a3ec720604f2
+700,Writing & Info Literacy I,WRIT,1101,10014,Sevil Aghayeva,21,2,e4579df7-773b-5f7e-8f3b-a3ec720604f2
+701,Writing & Info Literacy I,WRIT,1101,10015,,20,2,
+702,Writing & Info Literacy I,WRIT,1101,10017,Sabina Huseynova,20,2,4c3c0d70-b48c-5fab-bb0a-ee1920070a98
+703,Writing & Info Literacy I,WRIT,1101,10018,Sabina Huseynova,20,2,4c3c0d70-b48c-5fab-bb0a-ee1920070a98
+704,Writing & Info Literacy I,WRIT,1101,10019,Aynur Aghazade,21,2,686580b2-bff8-59ef-b006-56ade4725109
+705,Writing & Info Literacy I,WRIT,1101,10020,Aynur Aghazade,21,2,686580b2-bff8-59ef-b006-56ade4725109
+706,Writing & Info Literacy I,WRIT,1101,10021,Ulkar Asgarova,20,2,a3bec612-f863-5909-97e4-d1e20c2a8956
+707,Writing & Info Literacy I,WRIT,1101,10022,Sarvan Rasullu,21,2,0658c6dc-0ba0-5965-b244-e82c8e202372
+708,Writing & Info Literacy I,WRIT,1101,10023,Sarvan Rasullu,20,2,0658c6dc-0ba0-5965-b244-e82c8e202372
+709,Writing & Info Literacy I,WRIT,1101,10024,Sarvan Rasullu,20,2,0658c6dc-0ba0-5965-b244-e82c8e202372
+710,Writing & Info Literacy I,WRIT,1101,10025,Ulkar Asgarova,20,2,a3bec612-f863-5909-97e4-d1e20c2a8956
+711,Writing & Info Literacy I,WRIT,1101,10028,Antony Jose,21,2,3f024b78-f189-566c-89bb-c4b43b0e812d
+712,Writing & Info Literacy I,WRIT,1101,10029,Antony Jose,21,2,3f024b78-f189-566c-89bb-c4b43b0e812d
+713,Writing & Info Literacy I,WRIT,1101,10031,Lala A. Mammadova,21,2,6461f0fb-c7dd-54c7-8060-2aa77f317795
+714,Writing & Info Literacy I,WRIT,1101,10032,Ulkar Shafiyeva,25,2,bab5932b-e643-52c7-adf8-775e527e3cf3
+715,Writing & Info Literacy I,WRIT,1101,10033,Arzu Mammadova,21,2,a40e6233-91da-5be6-bd31-cc241c253709
+716,Writing & Info Literacy I,WRIT,1101,10034,Sevil Aghayeva,21,2,e4579df7-773b-5f7e-8f3b-a3ec720604f2
+717,Writing & Info Literacy I,WRIT,1101,10036,Sevil Aghayeva,35,2,e4579df7-773b-5f7e-8f3b-a3ec720604f2
+718,Writing & Info Literacy I,WRIT,1101,10037,Parvana Aghazade,20,2,5bd8ff88-9d3b-5e4a-b48a-0f6fb3a0d265
+719,Writing & Info Literacy I,WRIT,1101,10038,Parvana Aghazade,20,2,5bd8ff88-9d3b-5e4a-b48a-0f6fb3a0d265
+720,Writing & Info Literacy I,WRIT,1101,10039,,21,2,
+721,Writing & Info Literacy I,WRIT,1101,10040,Nazrin Baghirova,25,2,e80c9b53-cdda-5a98-8363-9337371a8441
+722,Writing & Info Literacy I,WRIT,1101,10041,Aynur Gabakbayova,20,2,59fad926-5ad7-542a-bb5c-e4fc2413567a
+723,Writing & Info Literacy I,WRIT,1101,10518,Sitara Huseynzada,25,2,10508bb5-3142-580d-9204-ca2f36dcffd4
+724,Writing & Info Literacy I,WRIT,1101,10519,Ulkar Asgarova,21,2,a3bec612-f863-5909-97e4-d1e20c2a8956
+725,Writing & Info Literacy I,WRIT,1101,10569,Parvana Aghazade,20,2,5bd8ff88-9d3b-5e4a-b48a-0f6fb3a0d265
+726,Writing & Info Literacy I,WRIT,1101,10572,Sarvan Rasullu,21,2,0658c6dc-0ba0-5965-b244-e82c8e202372
+727,Writing & Info Literacy I,WRIT,1101,10649,Nazrin Baghirova,25,2,e80c9b53-cdda-5a98-8363-9337371a8441
+728,Writing & Info Literacy I,WRIT,1101,10651,Nazrin Baghirova,25,2,e80c9b53-cdda-5a98-8363-9337371a8441
+729,Writing & Info Literacy I,WRIT,1101,10826,Ruhiyya Mustafayeva,21,2,d2d88461-0e59-50ca-ad7b-7a47b6d11a04
+730,Writing & Info Literacy I,WRIT,1101,10827,Sabina Huseynova,20,2,4c3c0d70-b48c-5fab-bb0a-ee1920070a98
+731,Writing & Info Literacy I,WRIT,1101,10828,Aynur Gabakbayova,21,2,59fad926-5ad7-542a-bb5c-e4fc2413567a
+732,Writing & Info Literacy I,WRIT,1101,11048,Aynur Gabakbayova,21,2,59fad926-5ad7-542a-bb5c-e4fc2413567a
+733,Writing & Info Literacy I,WRIT,1101,11049,Sitara Huseynzada,25,2,10508bb5-3142-580d-9204-ca2f36dcffd4
+734,Writing & Info Literacy I,WRIT,1101,11050,Sitara Huseynzada,25,2,10508bb5-3142-580d-9204-ca2f36dcffd4
+735,Writing & Info Literacy I,WRIT,1101,11051,Nazrin Baghirova,25,2,e80c9b53-cdda-5a98-8363-9337371a8441
+736,Writing & Info Literacy I,WRIT,1101,11052,Nazrin Baghirova,25,2,e80c9b53-cdda-5a98-8363-9337371a8441
+737,Writing & Info Literacy II,WRIT,1202,10004,Ruhiyya Mustafayeva,25,2,d2d88461-0e59-50ca-ad7b-7a47b6d11a04
+738,Writing & Info Literacy II,WRIT,1202,10829,Tamilla Mammadova,21,2,4315be6e-a835-5076-b0a6-054e47544d74
+739,Writing & Info Literacy II,WRIT,1202,10830,Tamilla Mammadova,21,2,4315be6e-a835-5076-b0a6-054e47544d74
+740,Writing & Info Literacy II,WRIT,1202,10831,Ruhiyya Mustafayeva,25,2,d2d88461-0e59-50ca-ad7b-7a47b6d11a04
+741,Writing & Info Literacy II,WRIT,1202,11158,Sabina Taghiyeva,20,2,da204d41-a164-529e-951e-27e8832a286f
+742,Writing & Info Literacy II,WRIT,1202,11159,Sabina Taghiyeva,21,2,da204d41-a164-529e-951e-27e8832a286f
+743,Zooculture,ANSC,3500,11206,,39,6,

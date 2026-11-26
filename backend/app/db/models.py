@@ -33,6 +33,7 @@ class ScheduleRunStatus(str, enum.Enum):
 
 class ScheduleChangeAction(str, enum.Enum):
     manual_patch = "manual_patch"
+    manual_assign = "manual_assign"
     publish = "publish"
 
 
@@ -124,7 +125,9 @@ class ScheduledSession(Base):
         ForeignKey("schedule_runs.id", ondelete="CASCADE"), nullable=False, index=True
     )
     lesson_id: Mapped[int] = mapped_column(Integer, nullable=False, index=True)
-    instructor_user_id: Mapped[str] = mapped_column(Uuid(as_uuid=False), nullable=False, index=True)
+    instructor_user_id: Mapped[Optional[str]] = mapped_column(
+        Uuid(as_uuid=False), nullable=True, index=True
+    )
     room_id: Mapped[int] = mapped_column(Integer, nullable=False)
     room_name: Mapped[str] = mapped_column(String(256), nullable=False)
     timeslot_id: Mapped[str] = mapped_column(String(64), nullable=False)
@@ -135,6 +138,7 @@ class ScheduledSession(Base):
     sequence_index: Mapped[int] = mapped_column(Integer, default=0)
     course_code: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
     course_title: Mapped[Optional[str]] = mapped_column(String(512), nullable=True)
+    crn: Mapped[Optional[str]] = mapped_column(String(32), nullable=True)
     enrollment: Mapped[int] = mapped_column(Integer, default=0)
     room_capacity: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
@@ -165,7 +169,7 @@ class UnscheduledLesson(Base):
         ForeignKey("schedule_runs.id", ondelete="CASCADE"), nullable=False, index=True
     )
     lesson_id: Mapped[int] = mapped_column(Integer, nullable=False)
-    instructor_user_id: Mapped[str] = mapped_column(Uuid(as_uuid=False), nullable=False)
+    instructor_user_id: Mapped[Optional[str]] = mapped_column(Uuid(as_uuid=False), nullable=True)
     times_per_week: Mapped[int] = mapped_column(Integer, nullable=False)
     sessions_assigned: Mapped[int] = mapped_column(Integer, nullable=False)
     sessions_needed: Mapped[int] = mapped_column(Integer, nullable=False)
@@ -173,6 +177,7 @@ class UnscheduledLesson(Base):
     partial_sessions: Mapped[Optional[list[Any]]] = mapped_column(JSONB, nullable=True)
     course_code: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
     course_title: Mapped[Optional[str]] = mapped_column(String(512), nullable=True)
+    crn: Mapped[Optional[str]] = mapped_column(String(32), nullable=True)
     enrollment: Mapped[int] = mapped_column(Integer, default=0)
 
     schedule_run: Mapped["ScheduleRun"] = relationship(back_populates="unscheduled")

@@ -72,11 +72,11 @@ def load_lessons() -> list[SchedulingLessonDto]:
                     {
                         "lessonId": int(row["lesson_id"]),
                         "instructorUserId": (row["instructor_user_id"] or "").strip(),
-                        "enrollment": 0,
                         "maxCapacity": int(row["available_seats"]),
                         "timesPerWeek": int(row["lessons_per_week"]),
                         "courseCode": row["course_number"],
                         "courseTitle": row["course_title"],
+                        "crn": (row.get("crn") or "").strip() or None,
                         "lessonType": "Section",
                     }
                 )

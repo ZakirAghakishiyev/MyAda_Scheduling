@@ -1,4 +1,8 @@
-"""Regenerate mock CSVs from app.mock_data.lessons_data (run from backend/: python scripts/export_mock_csvs.py)."""
+"""Regenerate instructors.csv + lessons.csv instructor_user_id columns from lessons.csv.
+
+Prefer scripts/import_fall_2026_mock.py to rebuild fixtures from Fall 2026 exports.
+Run from backend/: python scripts/export_mock_csvs.py
+"""
 
 from __future__ import annotations
 
@@ -9,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from app.mock_data.lessons_data import _RAW, instructor_name_to_id  # noqa: E402
+from app.mock_data.lessons_data import instructor_name_to_id, lesson_rows  # noqa: E402
 
 OUT = ROOT / "app" / "mock_data"
 
@@ -37,8 +41,9 @@ def main() -> None:
                 "instructor_user_id",
             ]
         )
-        for row in _RAW:
-            w.writerow([*row, mapping[row[5]]])
+        for row in lesson_rows():
+            uid = mapping.get(row[5], "") if row[5].strip() else ""
+            w.writerow([*row, uid])
     print(f"Wrote {OUT / 'instructors.csv'} and {OUT / 'lessons.csv'}")
 
 

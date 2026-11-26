@@ -1,6 +1,6 @@
 """
 Constraint scheduler ported from nodes/constraint_solver_node.py.
-Uses instructor_user_id and room_id as stable keys; lessons include lesson_id and course_code.
+Uses instructor_user_id and room_id as stable keys; lessons include lesson_id, course_code, and crn.
 """
 
 from __future__ import annotations
@@ -18,9 +18,10 @@ class RoomInput(TypedDict):
 
 class LessonInput(TypedDict, total=False):
     lesson_id: int
-    instructor_user_id: str
+    instructor_user_id: str | None
     course_code: str
     course_title: str
+    crn: str | None
     times_per_week: int
     enrollment: int
     max_capacity: int
@@ -35,9 +36,10 @@ class PreferenceInput(TypedDict, total=False):
 
 class ScheduledLessonOut(TypedDict, total=False):
     lesson_id: int
-    instructor_user_id: str
+    instructor_user_id: str | None
     course_code: str
     course_title: str
+    crn: str | None
     times_per_week: int
     enrollment: int
     max_capacity: int
@@ -46,9 +48,10 @@ class ScheduledLessonOut(TypedDict, total=False):
 
 class UnscheduledLessonOut(TypedDict, total=False):
     lesson_id: int
-    instructor_user_id: str
+    instructor_user_id: str | None
     course_code: str
     course_title: str
+    crn: str | None
     times_per_week: int
     enrollment: int
     max_capacity: int
@@ -107,17 +110,26 @@ def run_scheduler(
 
     for lesson in lessons:
         lesson_id = int(lesson["lesson_id"])
-        instructor_user_id = normalize_instructor_user_id(lesson["instructor_user_id"])
+        raw_instructor = lesson.get("instructor_user_id")
+        if raw_instructor is None or (isinstance(raw_instructor, str) and not str(raw_instructor).strip()):
+            instructor_user_id: str | None = None
+            # Unique booking key so unassigned lessons do not block each other.
+            booking_key = f"__unassigned_lesson__:{lesson_id}"
+        else:
+            instructor_user_id = normalize_instructor_user_id(raw_instructor)
+            booking_key = instructor_user_id
         course_code = lesson.get("course_code") or "UNKNOWN"
         course_title = lesson.get("course_title") or ""
+        raw_crn = lesson.get("crn")
+        crn = str(raw_crn).strip() if raw_crn not in (None, "") else None
         times_per_week = int(lesson.get("times_per_week", 1))
         enrollment = int(lesson.get("enrollment", 0))
         max_capacity = int(lesson.get("max_capacity", 0))
 
-        if instructor_user_id not in instructor_booked:
-            instructor_booked[instructor_user_id] = set()
+        if booking_key not in instructor_booked:
+            instructor_booked[booking_key] = set()
 
-        pref = pref_index.get(instructor_user_id, {})
+        pref = pref_index.get(instructor_user_id, {}) if instructor_user_id else {}
         strict = bool(pref.get("strict", False))
         sessions_assigned: list[dict[str, Any]] = []
         sessions_needed = times_per_week
@@ -144,7 +156,7 @@ def run_scheduler(
 
             for slot in candidate_slots:
                 slot_id = slot["id"]
-                if slot_id in instructor_booked[instructor_user_id]:
+                if slot_id in instructor_booked[booking_key]:
                     continue
                 room_found: RoomInput | None = None
                 for room in sorted(rooms, key=lambda r: r["capacity"]):
@@ -156,7 +168,7 @@ def run_scheduler(
                     room_found = room
                     break
                 if room_found:
-                    instructor_booked[instructor_user_id].add(slot_id)
+                    instructor_booked[booking_key].add(slot_id)
                     room_booked[room_found["id"]].add(slot_id)
                     day_load[slot["day"]] += 1
                     sessions_assigned.append(
@@ -168,7 +180,7 @@ def run_scheduler(
                             "room_id": room_found["id"],
                             "room_name": room_found["name"],
                             "room_capacity": room_found["capacity"],
-                            "preference_match": _slot_score(slot, pref) == 0,
+                            "preference_match": bool(pref) and _slot_score(slot, pref) == 0,
                         }
                     )
                     assigned = True
@@ -183,6 +195,7 @@ def run_scheduler(
                     "instructor_user_id": instructor_user_id,
                     "course_code": course_code,
                     "course_title": course_title,
+                    "crn": crn,
                     "times_per_week": times_per_week,
                     "enrollment": enrollment,
                     "max_capacity": max_capacity,
@@ -196,6 +209,7 @@ def run_scheduler(
                     "instructor_user_id": instructor_user_id,
                     "course_code": course_code,
                     "course_title": course_title,
+                    "crn": crn,
                     "times_per_week": times_per_week,
                     "enrollment": enrollment,
                     "max_capacity": max_capacity,

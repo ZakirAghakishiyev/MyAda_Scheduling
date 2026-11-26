@@ -1,4 +1,5 @@
-from fastapi import APIRouter, Depends, Query
+from fastapi import APIRouter, Depends, Query, status
+from fastapi.responses import Response
 
 from app.api.deps import DbDep, UserIdDep
 from app.clients.attendance_headers import bind_optional_upstream_bearer
@@ -17,6 +18,8 @@ from app.schemas.schedule import (
     ScheduleGenerateRequest,
     ScheduleGenerateResponse,
     ScheduleRunDetailResponse,
+    SessionAssignRequest,
+    SessionAssignResponse,
     SessionOptionsResponse,
     SessionOut,
     SessionPatchRequest,
@@ -24,6 +27,7 @@ from app.schemas.schedule import (
     UnscheduledOut,
 )
 from app.services import manual as manual_service
+from app.services import schedule_export
 from app.services import schedule_generate
 from app.services import schedule_publish
 from app.services import schedule_query
@@ -39,6 +43,8 @@ router = APIRouter(
 def post_generate(body: ScheduleGenerateRequest, db: DbDep) -> ScheduleGenerateResponse:
     try:
         return schedule_generate.generate_schedule(db, body.academic_year, body.semester)
+    except ValidationAppError as e:
+        raise http_validation(e) from e
     except UpstreamError as e:
         raise http_validation(ValidationAppError(e.message)) from e
 
@@ -72,6 +78,79 @@ def get_unscheduled(schedule_run_id: int, db: DbDep) -> list[UnscheduledOut]:
         return schedule_query.list_unscheduled(db, schedule_run_id)
     except NotFoundError as e:
         raise http_not_found(e) from e
+
+
+@router.get(
+    "/{schedule_run_id}/export",
+    summary="Export generated schedule as Excel",
+    response_class=Response,
+    responses={
+        200: {
+            "content": {
+                "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": {
+                    "schema": {"type": "string", "format": "binary"},
+                }
+            },
+            "description": "Excel workbook (.xlsx) of the schedule run",
+        },
+        404: {"description": "Schedule run not found"},
+    },
+)
+def export_schedule_excel(schedule_run_id: int, db: DbDep) -> Response:
+    try:
+        content, filename = schedule_export.export_schedule_xlsx(db, schedule_run_id)
+    except NotFoundError as e:
+        raise http_not_found(e) from e
+    return Response(
+        content=content,
+        media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        headers={
+            "Content-Disposition": f'attachment; filename="{filename}"',
+            "Cache-Control": "no-store",
+        },
+    )
+
+
+@router.get(
+    "/{schedule_run_id}/unscheduled/{unscheduled_id}/options",
+    response_model=SessionOptionsResponse,
+)
+def get_unscheduled_options(
+    schedule_run_id: int,
+    unscheduled_id: int,
+    db: DbDep,
+) -> SessionOptionsResponse:
+    try:
+        return manual_service.unscheduled_options(db, schedule_run_id, unscheduled_id)
+    except NotFoundError as e:
+        raise http_not_found(e) from e
+    except ValidationAppError as e:
+        raise http_validation(e) from e
+
+
+@router.post(
+    "/{schedule_run_id}/unscheduled/{unscheduled_id}/assign",
+    response_model=SessionAssignResponse,
+    status_code=status.HTTP_201_CREATED,
+)
+def post_unscheduled_assign(
+    schedule_run_id: int,
+    unscheduled_id: int,
+    body: SessionAssignRequest,
+    db: DbDep,
+    user_id: UserIdDep,
+) -> SessionAssignResponse:
+    try:
+        session = manual_service.assign_unscheduled(
+            db, schedule_run_id, unscheduled_id, body, user_id
+        )
+        return SessionAssignResponse(session=session)
+    except NotFoundError as e:
+        raise http_not_found(e) from e
+    except ConflictError as e:
+        raise http_conflict(e) from e
+    except ValidationAppError as e:
+        raise http_validation(e) from e
 
 
 @router.patch(
